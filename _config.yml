@@ -35,9 +35,9 @@ github.repo:         https://github.com/lmompela/DHPracticum_Spring_2027
 
 # About/contact
 author:
-  name:              Susanna Allés Torrent
-  url:               https://twitter.com/sallesto
-  email:             susanna_allles@miami.edu
+  name:              Ludovic Mompelat
+  url:               https://ludovic-mompelat.com
+  email:             ludovic.mompelat@miami.edu
 
 # Custom vars
 version:             1.1.0
