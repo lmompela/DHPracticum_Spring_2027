@@ -62,7 +62,7 @@
         {% assign label = 'Lesson unit' %}
         {% assign kind = 'lesson-unit' %}
       {% endif %}
-      <section class="lesson-section {{ kind }}" aria-labelledby="{{ heading_id }}">
+      <section class="lesson-section {{ kind }}{% if page.section_level == 3 %} lesson-section--major-h3{% endif %}" aria-labelledby="{{ heading_id }}">
         <p class="lesson-section-label">{{ label }}</p>
         {{ heading_open }}{{ heading }}{{ heading_close }}
         {{ body }}
