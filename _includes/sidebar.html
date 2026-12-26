@@ -9,14 +9,12 @@
   </div>
 
   <nav class="sidebar-nav">
-    <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">Home</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/DHPracticum_Spring23/about/">About</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/DHPracticum_Spring23/schedule/">Schedule</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/DHPracticum_Spring23/students/">Students</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/DHPracticum_Spring23/exercises/">Exercises</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/tutorials/" target="_blank">Tutorials</a>
-    <a class="sidebar-nav-item" href="https://susannalles.github.io/DHPracticum_Spring23/DHRI_2023/" target="_blank">DHRI 2023</a>
-    <a class="sidebar-nav-item" href="https://github.com/susannalles/DHPracticum_Spring23/">GitHub project</a>
+    <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | relative_url }}">Home</a>
+    <a class="sidebar-nav-item" href="{{ '/about/' | relative_url }}">About</a>
+    <a class="sidebar-nav-item" href="{{ '/schedule/' | relative_url }}">Schedule</a>
+    <a class="sidebar-nav-item" href="{{ '/assignments/' | relative_url }}">Assignments</a>
+    <a class="sidebar-nav-item" href="{{ '/tutorials/' | relative_url }}">Tutorials</a>
+    <a class="sidebar-nav-item" href="{{ '/resources/' | relative_url }}">Resources</a>
   </nav>
 
   <div class="sidebar-item">

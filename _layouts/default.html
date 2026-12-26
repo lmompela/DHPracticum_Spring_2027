@@ -1,32 +1,27 @@
-<!DOCTYPE html>
-<html lang="en-us">
-
+<!doctype html>
+<html lang="en">
   {% include head.html %}
-
-<body class="theme-base-0e">
-
-    {% include sidebar.html %}
-
-    <!-- Wrap is the content to shift when toggling the sidebar. We wrap the
-         content to avoid any CSS collisions with our real content. -->
-    <div class="wrap">
-      <div class="masthead">
-        <div class="container">
-          <h3 class="masthead-title">
-            <a href="{{ site.baseurl }}/" title="Home">{{ site.title }}</a>
-            <br/>
-            <small>{{ site.tagline }}</small>
-          </h3>
+  <body class="site-page{% if page.url == '/' %} home-page{% endif %}{% if page.url == '/schedule/' %} schedule-page{% endif %}{% if page.layout == 'session' %} session-page{% endif %}">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="site-container">
+        <div class="site-brand">
+          <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+          <p>{{ site.tagline }}</p>
         </div>
+        {% include site-nav.html %}
       </div>
-
-      <div class="container content">
+    </header>
+    <main class="site-main site-container" id="main-content">
+      <div class="content">
         {{ content }}
       </div>
-    </div>
-
-    <label for="sidebar-checkbox" class="sidebar-toggle"></label>
-
-    <script src='{{ site.baseurl }}/public/js/script.js'></script>
+    </main>
+    <footer class="site-footer">
+      <div class="site-container">
+        <p>{{ site.title }} · University of Miami</p>
+        <p><a href="{{ '/schedule/' | relative_url }}">Course schedule</a> · <a href="https://jekyllthemes.io/theme/lanyon">Theme foundation: Lanyon</a></p>
+      </div>
+    </footer>
   </body>
 </html>

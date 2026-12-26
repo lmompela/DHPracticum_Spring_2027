@@ -1,8 +1,34 @@
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Local instructor-only material and supplied package snapshots
+pedagogy/entry-survey.md
+pedagogy/archive/session-01/
+pedagogy/archive/session-02/
+pedagogy/archive/session-03/
+session-01-revision/
+session-01-revision.zip
+session-01-beginner/
+session-01-beginner.zip
+session-02-revision/
+
 # Ignore docs files
 _gh_pages
-_site
 .ruby-version
-.jekyll-cache
 
 # Numerous always-ignore extensions
 *.diff
@@ -12,14 +38,18 @@ _site
 *.rej
 *.swo
 *.swp
-*.zip
 *.vi
 *~
+*.tmp
+*.temp
+*.bak
+dh-practicum-root-revision.zip
 
 # OS or Editor folders
 .DS_Store
 ._*
 Thumbs.db
+Desktop.ini
 .cache
 .project
 .settings

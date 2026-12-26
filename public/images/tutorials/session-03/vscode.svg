@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
+<rect width="760" height="360" rx="12" fill="#f6f8fa"/>
+<rect x="16" y="16" width="728" height="328" rx="8" fill="white" stroke="#d0d7de"/>
+<rect x="16" y="16" width="728" height="44" rx="8" fill="#24292f"/>
+<text x="32" y="44" font-family="Arial" font-size="19" fill="white">VS Code workspace — four regions</text>
+<rect x="32" y="76" width="696" height="52" rx="5" fill="#eaf2fb" stroke="#a7c4e5"/>
+<text x="45" y="96" font-family="Arial" font-weight="bold" font-size="16" fill="#24292f">Explorer (left)</text>
+<text x="45" y="116" font-family="Arial" font-size="14" fill="#374151">Find folders and files; create proposal.md.</text>
+<rect x="32" y="138" width="696" height="52" rx="5" fill="#eaf2fb" stroke="#a7c4e5"/>
+<text x="45" y="158" font-family="Arial" font-weight="bold" font-size="16" fill="#24292f">Editor (center)</text>
+<text x="45" y="178" font-family="Arial" font-size="14" fill="#374151">Write and save the Markdown document.</text>
+<rect x="32" y="200" width="696" height="52" rx="5" fill="#eaf2fb" stroke="#a7c4e5"/>
+<text x="45" y="220" font-family="Arial" font-weight="bold" font-size="16" fill="#24292f">Preview (editor tab)</text>
+<text x="45" y="240" font-family="Arial" font-size="14" fill="#374151">Read the formatted result.</text>
+<rect x="32" y="262" width="696" height="52" rx="5" fill="#eaf2fb" stroke="#a7c4e5"/>
+<text x="45" y="282" font-family="Arial" font-weight="bold" font-size="16" fill="#24292f">Terminal (bottom)</text>
+<text x="45" y="302" font-family="Arial" font-size="14" fill="#374151">Type Git commands; read their output.</text>
+</svg>

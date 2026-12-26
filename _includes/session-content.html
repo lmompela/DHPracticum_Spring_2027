@@ -1,0 +1,72 @@
+{% assign heading_open = '<h2' %}
+{% assign heading_close = '</h2>' %}
+{% if page.section_level == 3 %}
+  {% assign heading_open = '<h3' %}
+  {% assign heading_close = '</h3>' %}
+{% endif %}
+{% assign parts = content | split: heading_open %}
+{% assign digits = '0123456789' %}
+{% assign numbered_sections = false %}
+{% for part in parts offset:1 %}
+  {% assign heading = part | split: heading_close | first %}
+  {% assign heading_title = heading | split: '>' | last | strip_html | strip %}
+  {% assign first_character = heading_title | slice: 0, 1 %}
+  {% if digits contains first_character %}
+    {% assign numbered_sections = true %}
+  {% endif %}
+{% endfor %}
+{{ parts | first }}
+
+<details class="lesson-outline">
+  <summary>On this page</summary>
+  <nav aria-label="Session sections">
+    <ol{% if numbered_sections %} class="lesson-outline--numbered"{% endif %}>
+      {% for part in parts offset:1 %}
+        {% assign heading = part | split: heading_close | first %}
+        {% assign heading_id = heading | split: 'id="' | last | split: '"' | first %}
+        {% assign heading_title = heading | split: '>' | last | strip_html | strip %}
+        {% if heading_id != 'break' %}
+          <li><a href="#{{ heading_id }}">{{ heading_title }}</a></li>
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </nav>
+</details>
+
+<div class="lesson-content">
+  {% for part in parts offset:1 %}
+    {% assign pieces = part | split: heading_close %}
+    {% assign heading = pieces | first %}
+    {% assign body = pieces | last %}
+    {% assign heading_id = heading | split: 'id="' | last | split: '"' | first %}
+    {% assign heading_title = heading | split: '>' | last | strip_html | strip %}
+    {% if heading_id == 'break' %}
+      <div class="lesson-break" id="{{ heading_id }}">Break</div>
+    {% else %}
+      {% if heading_id == page.prep_id %}
+        {% assign label = 'Before class' %}
+        {% assign kind = 'lesson-prep' %}
+      {% elsif heading_id contains 'before-session' %}
+        {% assign label = 'Next steps' %}
+        {% assign kind = 'lesson-closing' %}
+      {% elsif heading_id contains 'further-reading' or heading_id contains 'further-exploration' %}
+        {% assign label = 'Optional reference' %}
+        {% assign kind = 'lesson-reference' %}
+      {% elsif heading_id contains 'activity' or heading_id contains 'experiment' or heading_id contains 'hands-on' or heading_id contains 'assignment' %}
+        {% assign label = 'Activity' %}
+        {% assign kind = 'lesson-activity' %}
+      {% elsif heading_id contains 'opening' %}
+        {% assign label = 'Opening' %}
+        {% assign kind = 'lesson-opening' %}
+      {% else %}
+        {% assign label = 'Lesson unit' %}
+        {% assign kind = 'lesson-unit' %}
+      {% endif %}
+      <section class="lesson-section {{ kind }}" aria-labelledby="{{ heading_id }}">
+        <p class="lesson-section-label">{{ label }}</p>
+        {{ heading_open }}{{ heading }}{{ heading_close }}
+        {{ body }}
+      </section>
+    {% endif %}
+  {% endfor %}
+</div>

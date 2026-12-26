@@ -1,0 +1,26 @@
+---
+layout: default
+---
+
+{% assign title_parts = page.title | split: ' — ' %}
+<nav class="lesson-back" aria-label="Course navigation">
+  <a href="{{ '/schedule/' | relative_url }}">← Back to course schedule</a>
+</nav>
+
+<header class="lesson-hero">
+  {% if title_parts.size > 1 %}
+    <p class="lesson-kicker">{{ title_parts | first }}</p>
+    <h1>{{ title_parts | last }}</h1>
+  {% else %}
+    <p class="lesson-kicker">Session</p>
+    <h1>{{ page.title }}</h1>
+  {% endif %}
+  {% if page.central_question %}
+    <div class="lesson-question">
+      <p>Central question</p>
+      <p>{{ page.central_question }}</p>
+    </div>
+  {% endif %}
+</header>
+
+{% include session-content.html %}

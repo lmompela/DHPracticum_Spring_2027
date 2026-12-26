@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="390" viewBox="0 0 760 390">
+<rect width="760" height="390" rx="12" fill="#f6f8fa"/>
+<rect x="20" y="18" width="720" height="354" rx="8" fill="white" stroke="#d0d7de"/>
+<rect x="20" y="18" width="720" height="48" rx="8" fill="#24292f"/>
+<text x="40" y="49" font-family="Arial" font-size="19" fill="white">Commit changes</text>
+<rect x="42" y="82" width="676" height="38" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56" y="107" font-family="Arial" font-size="17" fill="#24292f">Commit message</text>
+<rect x="42" y="130" width="676" height="38" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56" y="155" font-family="Arial" font-size="17" fill="#24292f">Record preliminary research interests</text>
+<rect x="42" y="178" width="676" height="38" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56" y="203" font-family="Arial" font-size="17" fill="#24292f">Optional description</text>
+<rect x="42" y="226" width="676" height="38" rx="5" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+<text x="56" y="251" font-family="Arial" font-size="17" fill="#24292f">Commit directly to main (if permitted)</text>
+<rect x="42" y="274" width="676" height="38" rx="5" fill="#e8f2ff" stroke="#0969da" stroke-width="2"/>
+<text x="56" y="299" font-family="Arial" font-size="17" fill="#24292f">Commit changes</text>
+<text x="42" y="355" font-family="Arial" font-size="13" fill="#57606a">Illustrative interface — labels and placement may vary.</text></svg>

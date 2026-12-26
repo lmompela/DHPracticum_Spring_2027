@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img">
+<title>ai-research-manifesto.md — Edit</title>
+<rect width="760" height="360" rx="12" fill="#f6f8fa"/><rect x="20" y="18" width="720" height="324" rx="8" fill="white" stroke="#d0d7de"/><rect x="20" y="18" width="720" height="48" rx="8" fill="#24292f"/>
+<text x="40" y="49" font-family="Arial" font-size="19" fill="white">ai-research-manifesto.md — Edit</text>
+<rect x="42" y="80" width="676" height="37" rx="5" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="56" y="104" font-family="Arial" font-size="17" fill="#24292f">Existing principle: Verify quotations</text>
+<rect x="42" y="126" width="676" height="37" rx="5" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="56" y="150" font-family="Arial" font-size="17" fill="#24292f">Existing rationale: Check the original text</text>
+<rect x="42" y="172" width="676" height="37" rx="5" fill="#e8f2ff" stroke="#d0d7de"/>
+<text x="56" y="196" font-family="Arial" font-size="17" fill="#24292f">Append: ## Principle — Document methods</text>
+<rect x="42" y="218" width="676" height="37" rx="5" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="56" y="242" font-family="Arial" font-size="17" fill="#24292f">Preview: both principles remain visible</text>
+<rect x="42" y="264" width="676" height="37" rx="5" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="56" y="288" font-family="Arial" font-size="17" fill="#24292f">Commit changes…</text>
+<text x="42" y="328" font-family="Arial" font-size="13" fill="#57606a">Illustrative interface — not a live screenshot.</text></svg>

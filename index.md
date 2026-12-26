@@ -3,38 +3,18 @@ layout: default
 title: Home
 ---
 
-### Welcome to the Digital Humanities Practicum (MLL 774/ ENG 613) 
+# Digital Humanities Practicum (MLL 774 / ENG 613)
 
-Among the many definitions that have been given to the Digital Humanities here are two that fit this seminar:
+The Digital Humanities Practicum introduces students to computational approaches to the investigation of textual and cultural materials. Grounded in students' own disciplinary research interests, the course integrates theoretical reflection, technical experimentation and applied research to explore how computational methods can support humanistic inquiry.
 
-  > The digital humanities comprise the study of what happens at the intersection of computing tools with cultural artifacts of all kinds. This study begins where basic familiarity with standard software ends. It probes how these common tools may be used to make new knowledge from our cultural inheritance and from the contemporary world. It equips students to analyze problems in terms of digital methods, choose those best for the job at hand, apply them creatively and assess the results. It teaches students to use computing as an instrument to investigate how we know what we know, hence to strengthen and extend our knowledge of the world past and present. [ex P. Svensson, “[The Landscape of Digital Humanities](http://digitalhumanities.org/dhq/vol/4/1/000080/000080.html)”, DHQ 4.1, 2010]
+Students progressively acquire competencies in digital scholarship, programming, version control, data management, corpus construction, natural language processing and AI-assisted research. These competencies are developed through iterative research workflows emphasizing methodological transparency, critical evaluation and reproducibility.
 
-  > Digital Humanities research and teaching takes place at the intersection of digital technologies and humanities. DH aims to produce and use applications and models that make possible new kinds of teaching and research, both in the humanities and in computer science (and its allied technologies). DH also studies the impact of these techniques on cultural heritage, memory institutions, libraries, archives and digital culture. [Melissa Terras, [Quantifying Digital Humanities](https://melissaterras.org/2012/01/20/infographic-quantifying-digital-humanities/), December 2011]
+Rather than treating computational tools or digital resources as ends in themselves, the practicum situates them within the production of humanistic knowledge. Throughout the semester, students develop an original research project culminating in a scholarly paper accompanied by a digital portfolio that documents, illustrates and supports their research findings.
 
-And, certainly, these are only two of many! Check this site where every time you refresh, you get a different definition: <http://www.whatisdigitalhumanities.com/>). 
+## Course resources
 
-In this course we will move from basic concepts (what is data, files and formats, interfaces and the web architecture) to other more sophisticated (metadata), as well as different computation approaches to scholarly work across the humanities (text encoding, text analysis, mapping). The idea is to give you the space to explore different methods and tools across disciplines in digital scholarship and lay the ground for your future digital project.
+- [About the course]({{ '/about/' | relative_url }})
+- [Course schedule]({{ '/schedule/' | relative_url }})
+- [Research bibliography assignment]({{ '/assignments/research-bibliography/' | relative_url }})
 
-This course has an eminently hands-on component. Each session is divided into a set of readings to discuss as a group in class, a tutorial to be completed at home, and a time to troubleshooting.
-
-Each student, individually or in group, will have to conceive a digital portfolio or a proof of concept for a digital scholarly project.
-
-This seminar is part of the [Graduate Certificate in Digital Humanities](https://dh.miami.edu/academics/graduate-certificate/index.html).
-
-<hr>
-
-<div class="toc">
-<h2>When & Where</h2>
-<p>Thursday 5-7:45pm<br/> 
-Merrick 205</p>
-
-<h2>Who & Office Hours</h2>
-
-<p><a href="https://susannalles.com">Susanna Allés-Torrent</a><br/>
-<a href="mailto:susanna_alles@miami.edu">susanna_alles@miami.edu</a><br/>
-Merrick 210-23<br/>
-All Thursdays from 4pm to 5pm in Merrick 205 for troubleshooting AND by appointment
-</p>
-  
-</div>
-
+This seminar is part of the [Graduate Certificate in Digital Humanities](https://dh.miami.edu/academics/graduate-certificate/index.html) at the University of Miami.
