@@ -1,0 +1,45 @@
+---
+layout: default
+---
+
+<header class="home-hero" aria-labelledby="home-title">
+  <img class="home-hero__logo" src="{{ '/public/images/branding/dh-monogram.svg' | relative_url }}" width="160" height="160" alt="" aria-hidden="true">
+  <div class="home-hero__content">
+    <p class="home-hero__institution">UNIVERSITY OF MIAMI · DIGITAL HUMANITIES</p>
+    <h1 id="home-title">Digital Humanities Practicum</h1>
+    <p class="home-hero__semester">Spring 2027</p>
+    <p class="home-hero__subtitle">Humanistic Inquiry through Computational Methods</p>
+    <p class="home-hero__themes">Theory · Methods · Research Practice</p>
+    <p class="home-hero__instructor">Instructor: <strong>Ludovic Mompelat</strong></p>
+  </div>
+</header>
+
+<section class="home-explore" aria-labelledby="home-explore-title">
+  <h2 id="home-explore-title">Explore the course</h2>
+  <div class="home-cards">
+    <a class="home-card" href="{{ '/about/' | relative_url }}">
+      <svg class="home-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5.5C9.5 3.8 6.5 3.3 3 4v15c3.5-.7 6.5-.2 9 1.5 2.5-1.7 5.5-2.2 9-1.5V4c-3.5-.7-6.5-.2-9 1.5Zm0 0v15"/></svg>
+      <span class="home-card__text"><strong>Course overview</strong><span>Objectives and pedagogical approach.</span></span>
+      <span class="home-card__arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="home-card" href="{{ '/schedule/' | relative_url }}">
+      <svg class="home-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h3m3 0h3m-9 3h3"/></svg>
+      <span class="home-card__text"><strong>Schedule</strong><span>Weekly sessions, readings and classroom activities.</span></span>
+      <span class="home-card__arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="home-card" href="{{ '/assignments/' | relative_url }}">
+      <svg class="home-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-3M9 3h6v4H9zM8 12h8m-8 4h5"/></svg>
+      <span class="home-card__text"><strong>Assignments &amp; exercises</strong><span>Research development and cumulative deliverables.</span></span>
+      <span class="home-card__arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="home-card" href="{{ '/tutorials/' | relative_url }}">
+      <svg class="home-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></svg>
+      <span class="home-card__text"><strong>Tutorials</strong><span>Computational methods, environments and tools.</span></span>
+      <span class="home-card__arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+<section class="home-intro" aria-labelledby="home-intro-title">
+  {{ content }}
+</section>

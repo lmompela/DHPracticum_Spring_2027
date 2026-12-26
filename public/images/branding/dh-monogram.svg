@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Digital Humanities Practicum course monogram</title>
+  <rect width="200" height="200" rx="12" fill="#233C35"/>
+  <path d="M36 30H19V170H36 M164 30H181V170H164" fill="none" stroke="#D6A275" stroke-width="5"/>
+  <text x="100" y="132" font-family="Georgia, 'Times New Roman', serif" font-size="94" font-weight="bold" text-anchor="middle" fill="#F3F1EB">DH</text>
+</svg>

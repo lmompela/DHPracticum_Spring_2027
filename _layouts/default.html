@@ -6,7 +6,10 @@
     <header class="site-header">
       <div class="site-container">
         <div class="site-brand">
-          <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+          <a href="{{ '/' | relative_url }}">
+            {% if page.url != '/' %}<img src="{{ '/public/images/branding/dh-monogram-light.svg' | relative_url }}" width="32" height="32" alt="" aria-hidden="true">{% endif %}
+            <span>{{ site.title }}</span>
+          </a>
           <p>{{ site.tagline }}</p>
         </div>
         {% include site-nav.html %}

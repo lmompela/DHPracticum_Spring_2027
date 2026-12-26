@@ -24,7 +24,7 @@ By the end of the course, students will be able to:
 
 Students engage with assigned readings, classroom discussions, technical tutorials and practical exercises. Independent work includes research development, bibliography construction, analysis, documentation and revision in response to feedback.
 
-The [course schedule]({{ '/schedule/' | relative_url }}) provides session-specific activities and learning outcomes. The [research bibliography assignment]({{ '/assignments/research-bibliography/' | relative_url }}) develops throughout the semester.
+The [course schedule]({{ '/schedule/' | relative_url }}) provides session-specific activities and learning outcomes.
 
 Assessment components include participation, practical exercises, research presentations, ongoing research documentation and the final research project. Consult the official syllabus for grading weights, deadlines and course policies.
 

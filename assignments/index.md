@@ -17,21 +17,6 @@ Your research paper will develop a scholarly argument grounded in disciplinary s
 
 These complementary deliverables will develop progressively throughout the semester.
 
-### Research Manifesto
-
-[Personal Research Manifesto]({{ '/assignments/research-manifesto/' | relative_url }})
-
-**Introduced in Session 2 · Developed throughout the semester**
-
-Develop a personal manifesto articulating the principles and commitments that guide your approach to computational humanities research.
-
-This assignment culminates in two complementary deliverables:
-
-- A research manifesto published as part of your digital research portfolio.
-    
-- A critical research commentary submitted separately to the instructor, examining the intellectual development, scholarly foundations and practical implications of your principles.
-    
-
 ### Individual Research Project
 
 **Developed throughout the semester**

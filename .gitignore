@@ -25,6 +25,13 @@ session-01-revision.zip
 session-01-beginner/
 session-01-beginner.zip
 session-02-revision/
+archive/
+course/
+pedagogy/
+sessions/01-introduction/activities/
+sessions/DH-Coursebook-Drucker-Chapter3.pdf
+sessions/The Digital Humanities Coursebook - Johanna Drucker.pdf
+templates/
 
 # Ignore docs files
 _gh_pages

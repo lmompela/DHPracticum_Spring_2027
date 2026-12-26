@@ -28,7 +28,7 @@ By the end of this session, students will be able to:
 - Identify preliminary research interests within their disciplinary field.
     
 
-[Session 1 — Master session document]({{ '/sessions/01-introduction/' | relative_url }})
+[Session 1 — Readings, activities and assignments]({{ '/sessions/01-introduction/' | relative_url }})
 
 ## Session 2 — Artificial Intelligence and Humanistic Inquiry
 
@@ -49,7 +49,7 @@ By the end of this session, students will be able to:
 - Contribute to a collaboratively developed and version-controlled research document.
     
 
-[Session 2 — Master session document]({{ '/sessions/02-ai-humanistic-inquiry/' | relative_url }})
+[Session 2 — Readings, activities and assignments]({{ '/sessions/02-ai-humanistic-inquiry/' | relative_url }})
 
 ## Session 3 — Designing Humanities Research in a Computational Environment
 **Student Learning Outcomes**
@@ -67,7 +67,7 @@ By the end of this session, students will be able to:
       
 - Establish a working research bibliography using Zotero and verify bibliographic metadata.
     
-[Session 3 — Master session document]({{ '/sessions/03-research-design/' | relative_url }})
+[Session 3 — Readings, activities and assignments]({{ '/sessions/03-research-design/' | relative_url }})
 
 ## Session 4 — From Digital Materials to Research Data
 **Student Learning Outcomes**
@@ -81,7 +81,7 @@ By the end of this session, students will be able to:
       
 - Assemble and document an initial research corpus using reproducible practices.
     
-[Session 4 — Master session document]({{ '/sessions/04-digital-materials/' | relative_url }})
+[Session 4 — Readings, activities and assignments]({{ '/sessions/04-digital-materials/' | relative_url }})
 
 ## Session 5 — Classification, Structures and Web Representation
 
