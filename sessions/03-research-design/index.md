@@ -2,13 +2,14 @@
 layout: session
 title: "Session 3 — Designing Humanities Research in a Computational Environment"
 permalink: /sessions/03-research-design/
-central_question: "How do we transform a humanistic research interest into an empirically investigable computational research project?"
+central_question: "How can computational methods contribute to an existing humanistic research project?"
 prep_id: before-class
+section_level: 2
 ---
 
 ## Before class
 
-Bring your preliminary research interest, one possible source of materials and your [personal manifesto from Session 2]({{ '/assignments/research-manifesto/' | relative_url }}). Confirm access to your Codespaces via your private GitHub repository using the [Codespaces tutorial]({{ '/tutorials/environment/codespaces/' | relative_url }}).  Install Zotero and its browser Connector on your own computer using the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}).
+Bring an existing research question or project from your graduate work, relevant scholarly references, an example of your primary materials and your [personal manifesto from Session 2]({{ '/assignments/research-manifesto/' | relative_url }}). Confirm access to your Codespaces via your private GitHub repository using the [Codespaces tutorial]({{ '/tutorials/environment/codespaces/' | relative_url }}).  Install Zotero and its browser Connector on your own computer using the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}).
 
 ### Read and discuss
 
@@ -28,13 +29,11 @@ As you read, identify one passage about construction or experimentation as inqui
     
 - [Zotero]({{ '/tutorials/writing/zotero/' | relative_url }}) — reference management and bibliography creation.
     
-- [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) — collaboration, course synchronization and research workflows throughout the semester.
+- [Managing your research repository]({{ '/tutorials/git/research-workflow/' | relative_url }}) — collaboration, feedback and research workflows throughout the semester.
 
 ## 1. From principles to research decisions
 
-In Session 1 we distinguished representation, observation and interpretation. In Session 2 we asked how to retain methodological control when using computational tools. Today we put these principles into practice.
-
-Consider your preliminary research interest. What evidence would you need to investigate it? Which principle from your manifesto might affect your selection of materials? For instance, a commitment to traceability might require recording the edition of a novel rather than merely saving its text.
+Consider your existing research project and the questions you are already investigating. What evidence would you need to investigate it? Which principle from your manifesto might affect your selection of materials? For instance, a commitment to traceability might require recording the edition of a novel rather than merely saving its text.
 
 ## 2. Building as a form of inquiry
 
@@ -48,7 +47,7 @@ Burdick et al. identify five building blocks of digital humanities work. These a
 | Organization | Arrange files or database records | What counts as one document? |
 | Navigation | Search, filter or browse | Which relationships can a reader discover? |
 
-Imagine a digital exhibition of migration narratives. If its interface allows visitors to browse by country of publication but not by narrator's place of origin, it privileges one geographical relationship over another. Neither is inherently wrong, but each supports different questions. The design itself has interpretive consequences.
+Return to [Dickinson College Commentaries — Tacitus, *Agricola*, Chapter 30](https://dcc.dickinson.edu/tacitus-agricola/30), which we examined in Session 1. Its separation of the Latin text, notes, vocabulary and media provides different ways of engaging with the work. Identify how the five building blocks are reflected in this resource. Which decisions about organization and navigation facilitate particular scholarly activities? How might you organize your own research materials differently to support your research objectives?
 
 **Read and discuss:** Use Warwick's chapter to examine the relationship between building and theorizing. What tension does the author identify? What passage helps you decide whether construction can contribute to scholarship? Use Montfort's chapter to discuss exploratory programming: how might writing or modifying a procedure help generate questions rather than simply answer a predetermined one? Compare your passages. A failed experiment may reveal that a category or representation is inadequate; it does not automatically invalidate the research question.
 
@@ -56,101 +55,69 @@ Imagine a digital exhibition of migration narratives. If its interface allows vi
 
 Explore [DH Awards 2025](https://dhawards.org/dhawards2025/results/) for projects, [Reviews in Digital Humanities](https://reviewsindh.pubpub.org/) for scholarly evaluations, and [RIDE](https://ride.i-d-e.de/) for reviews of digital editions and resources. A review is not the project itself: follow the project link and inspect its actual materials or interface.
 
-### Worked example: a fictional digital exhibition
+<section class="activity" aria-labelledby="activity-project-investigation" markdown="1">
 
-Suppose an exhibition presents twenty migration narratives, with a map, searchable transcriptions and filters for publication date. Its stated aim is to examine changing representations of belonging.
+### Activity: Investigating existing digital humanities projects {#activity-project-investigation}
 
-| Aspect | What we can identify |
-|---|---|
-| Objective | Explore representations of belonging over time |
-| Materials | Twenty selected narratives; selection criteria still need checking |
-| Representation | Transcriptions, dates and geographic metadata |
-| Method | Search, filtering and mapping |
-| Evidence | Passages and documented relationships between texts |
-| Limitation | A map of publication locations does not establish characters' origins or migration routes |
+Select two actual projects: one relevant to your disciplinary research and another that uses a method or form of representation unfamiliar to you. Examine their materials, research objectives, scholarly documentation and interfaces. Identify which of Burdick et al.'s building blocks are visible, and consider what methodological decisions underpin each project.
 
-Notice the distinction between an interface feature and a research method. A map is not itself an argument. We must identify what its points represent, how they were selected and what relationship they make visible.
+Discuss which approaches might contribute to your own research and which would require adaptation.
 
-**Guided investigation:** In pairs, select one actual project. Find its stated objective, inspect one material or result, identify a representation decision, and propose one limitation. Record the project URL and distinguish what you observed from what you inferred. Compare your findings with the fictional example. Complete a second project comparison independently, choosing a method or discipline unfamiliar to you.
+</section>
 
-## 4. From a topic to an investigable question
+## 4. Integrating computational methods into your research
 
-A topic identifies an area of interest. A research question specifies what we want to understand. An empirical question identifies something observable that might contribute to an answer. A computational task specifies an operation on a representation of the materials. These are related but not interchangeable.
+A humanistic question specifies what we want to understand. An empirical question identifies something observable that might contribute to an answer. A computational task specifies an operation on a representation of the materials. 
+<section class="activity" aria-labelledby="activity-research-design" markdown="1">
 
-Return to our fictional extracts:
+### Activity: Developing a computational dimension of your project {#activity-research-design}
 
-> She returned home, but home no longer felt like home.
+<div class="activity-task" markdown="1">
 
-> He remembered the village, the sea and the house where he grew up.
+Work with your own research question, primary sources and relevant scholarly publications. Use the following framework to identify a manageable investigation that could contribute to your broader project.
 
-| Level | Example |
-|---|---|
-| Topic | Migration and belonging in literature |
-| Humanistic question | How do selected novels construct belonging and estrangement? |
-| Empirical question | In which narrative contexts do expressions associated with home occur? |
-| Materials | A documented selection of novels |
-| Computational task | Retrieve occurrences and surrounding passages |
-| Observation | The first extract contains three exact occurrences of home; the second contains none |
-| Interpretation | Repetition may signal estrangement in the first; remembered places may evoke belonging in the second |
-
-The observation does not establish that the first extract expresses belonging more strongly. Close reading and contextual knowledge remain necessary. Nor does the proposed task exhaust the humanistic question. It offers one possible route to evidence.
-
-A historian might instead investigate changing descriptions of migration in newspapers; a cultural studies researcher might examine how exhibitions categorize cultural identities. Each requires different units, materials and contextual knowledge.
-
-**Try it:** Write your topic, one humanistic question, one possible empirical question, a source of evidence and a limitation. Discuss with a partner whether the proposed observation would actually help answer the question. Revise the question or materials as necessary. You do not need to select a specific computational tool yet.
-
-## 5. Finding materials that can support the investigation
-
-A searchable archive is not necessarily a downloadable corpus. A corpus is a selected, documented collection assembled for a research purpose. Its composition affects the claims we can make.
-
-Open the [corpus resource guide]({{ '/sessions/03-research-design/corpus-resources/' | relative_url }}). Consider Project Gutenberg and a hypothetical archive of digitized newspaper images. The following is a worked feasibility comparison, not a verified assessment of a particular edition or archive.
-
-| Question | Candidate A: Gutenberg novel | Candidate B: newspaper archive |
+| Level | Questions to consider | Your project |
 |---|---|---|
-| Available representation | Plain text may be available | Page images; OCR may or may not exist |
-| Unit | Book, potentially chapters | Issue, page or article; boundaries need checking |
-| Access | Inspect an individual ebook's download options | Inspect actual archive access and export options |
-| Rights | Check the specific ebook and applicable jurisdiction | Check archive terms and item rights |
-| Potential bias | Digitized, often older works | Surviving issues and digitization choices |
-| Feasibility | Text analysis possible if permitted and suitable | May require transcription or OCR before analysis |
+| Topic | What phenomenon are you already investigating? | |
+| Humanistic question | What do you seek to understand, and how does this relate to existing scholarship? | |
+| Empirical question | What observable properties or relationships could contribute to an answer? | |
+| Materials | Which actual sources, editions or collections could provide relevant evidence? | |
+| Computational task | What operation might facilitate the investigation? | |
+| Observation | What evidence would the operation produce, and how could you evaluate it? | |
+| Interpretation | How would you relate that evidence to your disciplinary question and scholarship? | |
 
-Open one actual candidate resource. Inspect an item, not just the landing page. Record its title, source URL, language, period, representation, access and known or unknown rights. If no sample is accessible, record that limitation. Compare it with a second candidate independently. Do not download a large corpus yet.
+</div>
 
-**Discuss:** Does the availability of digital material influence the questions we ask? What might be excluded by selecting only readily downloadable texts? If the most appropriate material is unavailable, would you narrow your question, change your source or reconsider your method?
+<div class="activity-discussion" markdown="1">
+
+Discuss your proposed investigation with a partner. Would the anticipated observations help answer your research question? What would still require close reading, historical contextualization or theoretical interpretation? Identify a relevant publication that informs your approach. You do not need to select a specific computational tool yet.
+
+</div>
+
+</section>
+
+### Research materials and feasibility
+
+Examine an actual item from your proposed research materials. Consider its representation, access conditions, reuse permissions and suitability for the proposed investigation. If you need additional sources, consult the [corpus resource guide]({{ '/sessions/03-research-design/corpus-resources/' | relative_url }}).
+
+Record any limitations or unresolved questions. A searchable archive is not necessarily a downloadable corpus, and readily accessible materials are not necessarily the most appropriate evidence for your research question. Further source discovery and comparison can be completed as part of Exercise 1.
+
+Use your observations to develop the research proposal below.
 
 ## Break
 
-## 6. Establishing our research environment
+## 5. Establishing our research environment
 
 Throughout the semester, we will develop our research within a digital environment that allows us to organize materials, experiment with computational methods, document our decisions and collaborate.
 
-We will use three GitHub repositories, each serving a different purpose.
+We will use the two GitHub repositories established in Session 1, each serving a different purpose.
 
-|Repository|Purpose|
+| Repository | Purpose |
 |---|---|
-|Private research repository|Develop your investigation, complete research activities, document methodological decisions and exchange feedback with the instructor.|
-|Public portfolio repository|Present your research, publish your manifesto and communicate selected findings.|
-|Personal fork of the course repository|Maintain your own copy of the course materials, annotate lessons, develop notes and retrieve new course content.|
+| Private research repository | Develop your investigation, complete research activities, document methodological decisions and exchange feedback with the instructor. |
+| Public portfolio repository | Present your research, publish your manifesto and communicate selected findings. |
 
-These repositories will develop alongside one another throughout the semester.
-
-### Maintain your own copy of the course
-
-Until now, you have accessed our course materials through the course website.
-
-GitHub also allows you to create your own copy of the repository from which the website is generated. This operation is called **forking**.
-
-A fork allows you to modify course materials within your own repository without modifying the instructor's original materials. You can annotate lessons, add explanations, record questions or develop additional resources.
-
-You can also synchronize your fork with the original repository when new course materials become available.
-
-Follow the [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) tutorial to create your personal fork.
-
-Your fork will serve as your own evolving version of the course. Remember that it is public: private research materials and individual instructor feedback belong in your private research repository.
-
-If Git reports that your workspace and the repository on GitHub have developed independently, consult the synchronization and conflict-resolution procedures in [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}).
-
-We will encounter these situations naturally as our research and course materials develop. You do not need to experiment with conflict resolution unless a synchronization problem arises.
+These repositories will develop alongside one another throughout the semester. Access course materials directly through the course website and download individual resources as needed.
 
 ### Open your research workspace
 
@@ -183,13 +150,13 @@ This retrieves changes from your research repository on GitHub and integrates th
 
 If Git reports a problem, do not discard your work. We will progressively learn how to manage these situations.
 
-### Create your first research proposal
+### Document the computational dimension of your research
 
 In the Explorer, locate your `research` folder and the manifesto you created following Session 2.
 
 Within this folder, create a new file named `proposal.md`.
 
-Your proposal will develop throughout the semester as your research question, materials and methodology become more clearly defined.
+This proposal documents the investigation you will develop within the practicum, building on your existing research. Incorporate the questions, sources and methodological considerations identified earlier today.
 
 Begin with the following structure, adapting it to your investigation:
 
@@ -198,9 +165,9 @@ Begin with the following structure, adapting it to your investigation:
 
 ## Topic and disciplinary motivation
 
-## Research question
+## Research question and empirical question
 
-## Possible materials
+## Primary materials and source feasibility
 
 ## Possible methodological approaches
 
@@ -256,28 +223,73 @@ Remember that saving a document, committing a version and pushing that version t
 
 Throughout the semester, we will use these operations to document the development of our research and exchange feedback.
 
-## 7. Situating the investigation in existing scholarship
+## 6. Organizing and mobilizing scholarly references
 
-Our research questions do not exist in isolation.
+As we integrate computational methods into our existing research, our bibliography will progressively expand to encompass disciplinary scholarship, methodological publications, documentation of digital resources and research on the technologies we employ.
 
-Primary materials constitute the objects of our investigation, while secondary scholarship helps us formulate questions, develop methodologies and interpret evidence. A digital edition or corpus publication may contribute to both dimensions.
+Managing these different forms of scholarship is an integral part of developing and documenting our investigation.
 
-As your investigation develops, you will encounter publications concerning your research topic, computational methods and the broader theoretical or methodological questions raised by your work.
+We will use [Zotero](https://www.zotero.org/) throughout the semester to collect, organize and retrieve scholarly references, associate them with research materials and generate bibliographies.
 
-### Establish your research bibliography
+### Collecting and organizing references with Zotero
 
-Open Zotero on your personal computer and locate your research collection.
+Open Zotero on your personal computer and follow the demonstration.
 
-Follow the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}) to collect and verify bibliographic references.
+Select a publication from your existing research bibliography. Locate its publication page, library record or another reliable bibliographic source online.
 
-Begin by identifying at least two publications:
+During the demonstration, we will learn how to:
 
-- A disciplinary publication relevant to your research topic or question.
+1. Create a collection dedicated to your research project.
     
-- A methodological publication or a publication describing a relevant corpus, archive or digital resource.
+2. Import a publication using the Zotero Connector.
+    
+3. Examine and correct the imported bibliographic information.
+    
+4. Associate available full texts with bibliographic records.
+    
+5. Organize references using collections, tags and notes.
+    
+6. Generate a formatted bibliography.
     
 
-Examine the bibliographic information associated with each publication. Automatically imported metadata may contain errors, and an AI-generated reference is not necessarily an authentic publication.
+Consult the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}) whenever you need to revisit these operations.
+
+### Developing the bibliography of your computational investigation
+
+<section class="activity" aria-labelledby="activity-research-bibliography" markdown="1">
+
+#### Activity: Extending your existing research bibliography {#activity-research-bibliography}
+
+Begin with the scholarship that already informs your research.
+
+Select publications that are particularly relevant to the investigation you outlined earlier in this session. Then identify additional scholarship that could inform its computational or methodological dimension.
+
+Consider publications addressing:
+
+- The phenomenon and theoretical questions you are investigating.
+    
+- Relevant approaches to the analysis of your primary materials.
+    
+- Computational methods that could contribute to your investigation.
+    
+- Digital editions, corpora, archives or datasets relevant to your project.
+    
+- Methodological and ethical considerations raised by your proposed approach.
+    
+
+Add relevant publications to your Zotero collection.
+
+Examine the bibliographic information associated with each reference. Consider whether the imported information adequately identifies the publication and its particular edition or version.
+
+Generate a bibliography using a citation style appropriate to your discipline and incorporate it into the **Preliminary bibliography** section of `research/proposal.md`.
+
+</section>
+
+Your Zotero collection will continue to develop throughout the semester alongside your research.
+
+As we encounter new methods, formulate methodological principles and interpret our findings, we will return to this collection and extend it accordingly.
+
+In Session 5, we will also examine Zotero from a different perspective: as a system for classifying, describing and organizing scholarly information through structured metadata.
 
 ### Integrate your bibliography into your proposal
 
@@ -293,11 +305,11 @@ Your bibliography will develop throughout the semester as your research progress
 
 We will return to the structure and organization of bibliographic information when we investigate classification and metadata in Session 5.
 
-## 8. Before Session 4 — Exercise 1
+## 7. Before Session 4 — Exercise 1
 
 Complete the [research workspace and preliminary proposal assignment]({{ '/assignments/research-workspace/' | relative_url }}).
 
-This assignment brings together your exploration of digital humanities projects, identification of research materials, preliminary proposal and initial bibliography.
+This assignment brings together your identification of research materials, preliminary proposal and initial bibliography.
 
 Revisit your research manifesto if today's discussions or research decisions provide a reason to reconsider or develop a principle.
 
@@ -305,7 +317,7 @@ Prepare a short presentation of approximately five minutes introducing:
 
 - Your research topic and disciplinary motivation.
     
-- Your preliminary research question.
+- Your research question and the empirical question you propose to investigate.
     
 - Your candidate research materials, including an actual sample or source interface.
     

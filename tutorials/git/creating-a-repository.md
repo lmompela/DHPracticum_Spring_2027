@@ -40,7 +40,7 @@ Select the pencil icon to edit the README. Keep existing instructions. Append:
 I am interested in representations of belonging in literature.
 ```
 
-Replace the example with your own interest or keep the fictional example. Select Preview to see the formatted text.
+Replace this illustrative interest statement with your own research interest, or keep it as a practice example; it is not a source quotation. Select Preview to see the formatted text.
 
 ![Editing and previewing a README]({{ '/public/images/tutorials/git/edit.png' | relative_url }})
 

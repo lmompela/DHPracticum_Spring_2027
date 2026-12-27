@@ -4,8 +4,7 @@ title: Session 4 — From Digital Materials to Research Data
 permalink: /sessions/04-digital-materials/
 central_question: "How do the decisions we make when transforming cultural materials into digital research data influence what we can observe, analyze and ultimately claim about them?"
 prep_id: read-and-discuss
-section_level: 3
----
+section_level: 2
 ---
 
 ## Before class
@@ -17,22 +16,20 @@ Complete [Exercise 1 — Research Design and Workspace]({{ '/assignments/researc
 Drucker, Johanna. “Chapter 3: Digitization.” _The Digital Humanities Coursebook: An Introduction to Digital Methods for Research and Scholarship_. Routledge, 2021.
 
 - Section 3a — Digital documents: formats and protocols.
-    
+
 - Section 3b — Digitization and file formats.
-    
 
 As you read, consider the materials you intend to investigate. Which properties of these materials would need to be preserved in a digital representation? Which transformations might be necessary to make them available for computational analysis?
 
 ### Accompanying resources
 
 - [Bash and research file management]({{ '/tutorials/environment/bash/' | relative_url }}) — practical reference for working with files in Codespaces.
-    
+
 - Milligan, Ian, and James Baker. “[Introduction to the Bash Command Line](https://programminghistorian.org/en/lessons/intro-to-bash).” _The Programming Historian_, 2014 — supplementary tutorial.
-    
+
 - [Finding corpora, datasets and digital collections]({{ '/sessions/03-research-design/corpus-resources/' | relative_url }}) — research resource guide.
-    
-- [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) — synchronization and collaborative research procedures.
-    
+
+- [Managing your research repository]({{ '/tutorials/git/research-workflow/' | relative_url }}) — synchronization and collaborative research procedures.
 
 ## 1. Student research presentations
 
@@ -41,17 +38,16 @@ Present your preliminary research project, drawing on the work developed during 
 Introduce:
 
 - Your research topic and disciplinary motivation.
-    
+
 - Your preliminary research question.
-    
+
 - Your potential research materials, including an actual sample or source interface.
-    
+
 - The potential contribution of computational methods.
-    
+
 - Your preliminary portfolio idea.
-    
+
 - An unresolved methodological or practical challenge.
-    
 
 Where relevant, explain how the digital humanities projects you examined have informed your investigation.
 
@@ -84,18 +80,16 @@ Return to Drucker, Section 3b.
 **Comprehension**
 
 - What processes and technical considerations does Drucker identify in the digitization of analog materials?
-    
+
 - How do the properties of the source medium influence the resulting digital document?
-    
 
 **Critical reflection**
 
 - Is making a document searchable equivalent to preserving it?
-    
+
 - Which features of your own research materials would be essential to retain?
-    
+
 - Which features could be omitted without compromising your investigation?
-    
 
 ## 3. Digital documents, formats and protocols
 
@@ -126,19 +120,18 @@ UTF-8 is a widely used encoding for Unicode text. It is not itself a file format
 Return to Drucker, Section 3a.
 
 - How does Drucker distinguish formats and protocols?
-    
+
 - What role does HTML play in the representation of web documents?
-    
+
 - Why might a document that displays correctly in one application become unreadable in another?
-    
+
 - Does changing a filename extension actually convert its format?
-    
 
 ## 4. One research object, multiple representations
 
-Imagine that we obtain a nineteenth-century novel from a digital library.
+Consider the digital representations of Tacitus’s *Agricola* examined in Session 1.
 
-It may be available as scanned page images, a PDF, plain text or a structured digital edition.
+The manuscript images, edited Latin text and English translation make different features of the work accessible.
 
 These representations support different investigations.
 
@@ -156,27 +149,37 @@ These representations support different investigations.
 
 These are examples of formats we may encounter throughout the course, rather than an exhaustive inventory of digital formats.
 
-### Example: representing dramatic dialogue
+<section class="activity" aria-labelledby="activity-attributed-speech" markdown="1">
 
-A plain-text version of a play might contain:
+### Example: representing an attributed speech {#activity-attributed-speech}
 
-```
-ANA: No quiero volver.
-LUIS: ¿Por qué?
-```
+<div class="activity-materials" markdown="1">
 
-A structured representation could explicitly identify the speakers:
+Return to [Tacitus, *Agricola*, chapter 30](https://dcc.dickinson.edu/tacitus-agricola/30). The Latin edition presents a speech attributed to Calgacus, not an authenticated transcript. A plain-text excerpt could contain:
 
 ```
-<sp who="#ana"><p>No quiero volver.</p></sp>
-<sp who="#luis"><p>¿Por qué?</p></sp>
+Calgacus: Auferre trucīdāre rapere falsīs nōminibus imperium.
 ```
 
-The second example uses simplified TEI-style markup. It is not a complete TEI document.
+</div>
 
-It illustrates how explicitly encoding speaker identity could facilitate comparisons between characters.
+<div class="activity-task" markdown="1">
+
+A structured representation could explicitly identify the attributed speaker and distinguish the added label from the source text:
+
+```
+<sp who="#calgacus" xml:lang="la"><p>Auferre trucīdāre rapere falsīs nōminibus imperium.</p></sp>
+```
+
+This is simplified TEI-style markup, not a complete TEI document. The quotation follows Dickinson's edition; the speaker label is an analytical addition.
+
+Compare the [manuscript images](https://viewer.lib.harvard.edu/viewer/URN-3:FHCL:29001770?n=123) and [English translation](https://moderntranslationproject.com/tacitus/agricola/church-brodribb/agricola/). Consider what each representation preserves or makes accessible.
 
 However, the markup also reflects decisions about what constitutes a speech and how speakers are identified.
+
+</div>
+
+</section>
 
 ### Activity: Choosing a representation
 
@@ -225,9 +228,8 @@ Normalizing historical spelling may improve retrieval while eliminating variatio
 Return to Drucker, Section 3b.
 
 - Which digitization decisions affect the quality or usability of a digital representation?
-    
+
 - How might technical specifications constrain what can subsequently be examined?
-    
 
 ### Critical reflection
 
@@ -241,172 +243,90 @@ Consider the relevance of inspecting source images, comparing transcriptions aga
 
 ## Break
 
-## 6. Working with digital materials in Codespaces
+## 6. Working with your research materials in Codespaces
 
-Until now, we have primarily used GitHub and Codespaces to create and revise research documents.
+We will now acquire, inspect, organize and, where appropriate, transform materials associated with your own research project. Follow the demonstration using an actual source identified in Session 3.
 
-We will now use our computational environment to acquire, inspect, organize and transform digital research materials.
+Open the Codespace associated with your private research repository. In the terminal, check your repository:
 
-Open the Codespace associated with your private research repository.
-
-Before beginning, check the state of your repository and retrieve any contributions from the instructor.
-
-```
+```bash
 git status
+```
+
+If you are on `main` and your working tree is clean, retrieve any instructor contributions:
+
+```bash
 git pull --ff-only origin main
 ```
 
-Run the pull command only when you are on `main` and your working tree is clean.
+Consult [Managing your research repository]({{ '/tutorials/git/research-workflow/' | relative_url }}) if necessary.
 
-Consult [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) if synchronization is necessary.
+The Explorer and terminal provide two ways of interacting with the same files. We will use Bash, the command-line shell in our Linux environment. Consult the [Bash and research file management tutorial]({{ '/tutorials/environment/bash/' | relative_url }}) for technical procedures.
 
-### Understanding our computational workspace
+<section class="activity" aria-labelledby="activity-research-files" markdown="1">
 
-The Explorer in Codespaces provides a graphical representation of your files and directories.
+### Guided investigation: From a digital source to a research file {#activity-research-files}
 
-The terminal provides another way of interacting with those same files and directories through commands.
+#### Stage 1 — Organize your workspace
 
-We will use Bash, the command-line shell available in our Linux computational environment.
+From the root of your private research repository, create the directories for your research materials:
 
-Consult the [Bash and research file management tutorial]({{ '/tutorials/environment/bash/' | relative_url }}) throughout the following activities.
-
-### Guided investigation: From a digital edition to a research file
-
-We will work with a digital edition of Leo Tolstoy's _War and Peace_, available through [Project Gutenberg](https://www.gutenberg.org/ebooks/2600).
-
-Our objective is not to analyze the novel itself, but to investigate the properties of a digital document that might subsequently become part of a research corpus.
-
-#### Stage 1 — Organize the workspace
-
-From the root of your research repository, create a directory for today's exercise.
-
-```
-mkdir -p exercises/02/raw exercises/02/derived
-cd exercises/02
+```bash
+mkdir -p research/corpus/raw research/corpus/derived
+cd research/corpus
 ```
 
-Compare the result in the Explorer and the terminal.
-
-Why might we want to distinguish source files from files produced through subsequent transformations?
+Compare the result in the Explorer and terminal. Why distinguish source files from files produced through transformations?
 
 #### Stage 2 — Acquire a digital representation
 
-Open the Project Gutenberg record in your browser.
+Examine the source record for one of your own research materials. Identify its creator, title, language, edition or version, available formats and conditions of access and reuse.
 
-Before downloading the text, examine the information associated with the digital edition.
+Download a permitted representation and upload it to `raw/` using the Explorer. Preserve the file as obtained. If your own materials are unavailable or unsuitable for a plain-text demonstration, choose a relevant work from [Project Gutenberg](https://www.gutenberg.org/) or another permitted collection. Such a practice file need not become part of your corpus; keep it separately and label it as practice material.
 
-Identify, where available:
+Do not upload restricted or sensitive materials merely because your repository is private. Document their location and access constraints and discuss alternatives with the instructor.
 
-- Author and title.
-    
-- Language and translator.
-    
-- Edition or publication information.
-    
-- Available digital formats.
-    
-- Conditions of access and reuse.
-    
+#### Stage 3 — Inspect the document
 
-Download the plain-text version and place it in your `raw/` directory using the Codespaces Explorer.
+Use `ls` to identify the filename. For a plain-text file, adapt the following commands by replacing `YOUR_FILE.txt` with its actual filename:
 
-Name the file `tolstoy.txt`.
-
-Alternatively, use the download procedure described in the Bash tutorial if a permitted direct download URL is available.
-
-#### Stage 3 — Inspect the digital document
-
-Use the following commands to examine the file:
-
-```
-file raw/tolstoy.txt
-head -n 20 raw/tolstoy.txt
-tail -n 20 raw/tolstoy.txt
-wc -l -w -c raw/tolstoy.txt
+```bash
+file "raw/YOUR_FILE.txt"
+head -n 20 "raw/YOUR_FILE.txt"
+tail -n 20 "raw/YOUR_FILE.txt"
+wc -l -w -c "raw/YOUR_FILE.txt"
 ```
 
-Open the same file in the Codespaces editor.
+For images, audio, PDF or other non-plain-text formats, use `file` and an appropriate viewer instead of applying text commands indiscriminately.
 
-Compare what you can observe through the editor and through the terminal.
+Compare the terminal observations with the document in the editor or viewer. What does the representation contain? Are there editorial materials, licensing notices, layout features or possible extraction errors? What would the reported counts actually measure? Which features matter for your research question?
 
-Investigate the following questions:
+#### Stage 4 — Experiment with a derived representation
 
-- What format and character encoding does the file appear to use?
-    
-- Does the file contain only the literary text?
-    
-- Can you identify publication information, licensing notices or editorial materials?
-    
-- What does the reported word count include?
-    
-- Would that count necessarily be appropriate for an investigation of Tolstoy's vocabulary?
-    
+For a plain-text source, create a working copy and extract a small inspection sample:
 
-The computational observations describe the digital file. They do not necessarily describe the literary work in isolation.
-
-#### Stage 4 — Create a derived representation
-
-Create a working copy of the source file.
-
-```
-cp raw/tolstoy.txt derived/working.txt
-```
-
-Extract the first and last twenty lines into a separate file:
-
-```
+```bash
+cp "raw/YOUR_FILE.txt" derived/working.txt
 head -n 20 derived/working.txt > derived/sample.txt
 tail -n 20 derived/working.txt >> derived/sample.txt
-```
-
-Inspect the resulting file:
-
-```
 cat derived/sample.txt
-wc -l derived/sample.txt
 ```
 
-Open both the source file and the derived sample in the editor.
+Use distinct output filenames if these already exist. The sample is a demonstration of extraction, not a representative literary sample. For other formats, discuss an appropriate transformation with the instructor. Do not transform files unnecessarily.
 
-What information has been retained? What information has been excluded?
+What has been retained or excluded? Would this representation support your investigation? Which decisions require disciplinary expertise?
 
-Would this sample constitute an appropriate representation of the novel for literary analysis?
+#### Stage 5 — Compare representations and document observations
 
-The objective of this operation is to demonstrate how computational procedures produce new representations of existing materials. It is not a procedure for constructing a representative literary sample.
+If another representation of your source is available, compare it with the one acquired. Record relevant differences, limitations, source locations and any transformations in `research/corpus/README.md`. If no alternative exists, record that limitation. Keep practice-file observations distinct from claims about your own corpus.
 
-#### Stage 5 — Compare representations
+</section>
 
-Return to the Project Gutenberg record and examine the HTML version of the same work.
+## 7. Constructing and documenting your research corpus
 
-Compare the rendered HTML document with the plain-text version.
+A digital collection becomes a research corpus through selection and organization for a particular investigation. Extend the work begun above to a small sample of your own materials (for textual research, approximately two to five documents, or an equivalent sample appropriate to your project).
 
-Consider the representation of headings, paragraphs, emphasis, illustrations, navigation and editorial information.
-
-Which features are present in both representations? Which are more accessible in one than in the other?
-
-Record three observations in `exercises/02/README.md`.
-
-### Discussion
-
-We have acquired, inspected and transformed a digital document without yet conducting a substantive literary analysis.
-
-Nevertheless, each of these operations has implications for the evidence that would become available through subsequent computational procedures.
-
-Which operations could be automated? Which decisions would still require knowledge of the research materials and objectives?
-
-## 7. Constructing a preliminary research corpus
-
-A digital collection becomes a research corpus through selection and organization for a particular investigation.
-
-Downloading a set of texts is therefore only the beginning.
-
-We must establish what counts as a document, why particular materials are included, which versions we are using and how transformations are documented.
-
-Throughout the semester, we will progressively develop a research corpus within our private research environment, where appropriate.
-
-A preliminary organization might look like this:
-
-```
+```text
 research/corpus/
 ├── README.md
 ├── metadata.tsv
@@ -414,83 +334,46 @@ research/corpus/
 └── derived/
 ```
 
-|Component|Function|
-|---|---|
-|`README.md`|Documents the purpose, composition, selection criteria and limitations of the corpus.|
-|`metadata.tsv`|Records structured information about individual documents.|
-|`raw/`|Preserves source files as obtained.|
-|`derived/`|Contains representations produced through extraction, cleaning or other transformations.|
+| Component | Function |
+| --- | --- |
+| `README.md` | Purpose, composition, selection criteria, observations, transformations and limitations. |
+| `metadata.tsv` | Structured information about individual research units. |
+| `raw/` | Permitted source files as obtained. |
+| `derived/` | Working representations, when necessary. |
 
-The term _raw_ does not imply that the files are unmediated originals. They may already be the products of digitization, transcription, editing or extraction.
+The term *raw* does not imply an unmediated original. Preserve the source representation as obtained while documenting subsequent transformations.
 
-The distinction allows us to preserve the materials as obtained while experimenting with alternative representations.
+### Documenting composition
+
+In your corpus README, explain the relationship between the materials and your research question, what constitutes a research unit, your inclusion and exclusion criteria, limitations and possible transformations. Distinguish decisions from unresolved questions. Incorporate the observations from the guided investigation rather than creating a second report.
 
 ### Documenting provenance
 
-For each document, we need to record information that will allow us to identify the material and understand how it became part of our corpus.
+Create `research/corpus/metadata.tsv`. A TSV file uses actual tab characters to separate fields. Each row describes one research unit. Begin with the following fields, adapting them to your project.
 
-Consider the following preliminary metadata fields:
+| Field | Purpose |
+| --- | --- |
+| `document_id` | Unique identifier. |
+| `title` | Title or identifying description. |
+| `creator` | Author, creator or institution. |
+| `language` | Language or languages. |
+| `date` | Relevant creation or publication date. |
+| `version` | Edition, translation or digital version. |
+| `source_url` | Source location. |
+| `retrieval_date` | Actual acquisition date. |
+| `format` | Digital format. |
+| `rights` | Known access and reuse conditions. |
+| `filename` | Associated source filename, where applicable. |
+| `notes` | Observations and uncertainties. |
 
-|Field|Purpose|
-|---|---|
-|Document ID|Identify an individual document consistently.|
-|Title and creator|Identify the cultural or textual object.|
-|Language|Document its linguistic properties.|
-|Date|Situate the material historically.|
-|Edition or version|Identify the particular representation obtained.|
-|Source URL|Document where the material was obtained.|
-|Retrieval date|Record when the material was acquired.|
-|Format|Identify the type of digital representation.|
-|Rights|Document known conditions of access and reuse.|
+Use your own source record to create the first metadata row during the demonstration. Record `Unknown` or `Not applicable` as appropriate rather than inventing information. We will refine these records in Session 5.
 
-Not every field will be equally relevant to every research project.
+### Reconsidering your research design
 
-Record uncertainty rather than inventing missing information.
+Has inspecting your materials changed your understanding of the feasibility, scope or methodology of your investigation? Revise your proposal or manifesto only when warranted, and add relevant scholarship to Zotero.
 
-We will investigate the structure of metadata and the implications of classification decisions in Session 5.
+## 8. Before Session 5 — Exercise 2
 
-### Reflection and discussion
+Complete [Exercise 2 — Constructing and Documenting a Research Corpus]({{ '/assignments/research-corpus/' | relative_url }}), building on today's work. Commit and push the intended permitted files and verify their availability on GitHub. Stop your Codespace when finished.
 
-- What should count as a document in your research: a novel, chapter, speech, article or another unit?
-    
-- Why might two digital editions of the same work require different identifiers?
-    
-- What would another researcher need to reconstruct your corpus and understand your decisions?
-    
-
-## 8. Apply these principles to your research
-
-Return to the potential materials identified in your research proposal.
-
-Select one source and examine the digital representations available to you.
-
-Identify:
-
-- The features that must be preserved for your research question.
-    
-- A potential limitation or source of error.
-    
-- A way of investigating that limitation.
-    
-- Transformations that may be necessary before computational analysis.
-    
-
-Begin establishing the organization of your own research corpus.
-
-Only acquire and upload materials that you are permitted to process and store in GitHub and Codespaces. A private repository is not necessarily an appropriate environment for restricted or sensitive research data.
-
-If your materials cannot be stored in this environment, document their properties and access constraints, and discuss an appropriate alternative with the instructor.
-
-## 9. Before Session 5 — Exercise 2
-
-Complete [Exercise 2 — Constructing and Documenting a Research Corpus]({{ '/assignments/research-corpus/' | relative_url }}).
-
-This exercise extends today's guided investigation to the materials associated with your own research project.
-
-Revisit your research proposal and manifesto if your examination of the materials provides a meaningful reason to reconsider a question, methodological decision or principle.
-
-Record the intended changes through Git, push your work to your private research repository and verify the submission on GitHub.
-
-Stop your Codespace when you have finished working.
-
-In Session 5, we will examine how classification and metadata allow us to organize research materials and make particular relationships between them observable.
+In Session 5, we will examine classification, metadata and structured representation using your preliminary corpus.

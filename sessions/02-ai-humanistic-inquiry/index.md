@@ -4,6 +4,7 @@ title: "Session 2 — Artificial Intelligence and Humanistic Inquiry"
 permalink: /sessions/02-ai-humanistic-inquiry/
 central_question: "Under what conditions can artificial intelligence contribute to the production of humanistic knowledge?"
 prep_id: preparation-and-accompanying-resources
+section_level: 2
 ---
 
 ## Preparation and accompanying resources
@@ -11,29 +12,15 @@ prep_id: preparation-and-accompanying-resources
 - Read the [Human-First AI Manifesto](https://www.humanfirstaimanifesto.com/).
 - Revisit the [Manifesto for the Digital Humanities](https://oep.hypotheses.org/78) (2010), focusing on access, education, collaboration and methodological diversity.
 - Revisit Church, K., & Liberman, M. (2021). [The Future of Computational Linguistics: On Beyond Alchemy](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2021.625341/full), particularly Sections 1.1 and 1.3.
-- Bring one example of AI use in your discipline and one concern about its reliability or implications. Have your GitHub account and Session 1 research interests available.
+- Bring one example of AI use in your discipline and one concern about its reliability or implications.
 
 Reference tutorials (consult as needed): [Git and version control]({{ '/tutorials/git/introduction-git-github/' | relative_url }}), [Collaborative writing on GitHub]({{ '/tutorials/git/collaborative-writing/' | relative_url }}). Our [personal research manifesto assignment]({{ '/assignments/research-manifesto/' | relative_url }}) begins today and continues throughout the semester.
 
-## 1. From disciplinary interests to research possibilities
+## 1. Comparing visions of technological development
 
-Return to your README. In pairs, discuss the phenomenon you selected, possible materials, an observation that computation might enable, and a question that would still require disciplinary interpretation. You do not need a finalized corpus or method. Revise your preliminary interest if the discussion changes it.
+In Session 1, we examined how digital resources and computational methods can facilitate humanistic inquiry, and considered the complementary strengths of manual and automated investigation. Today we extend that discussion to artificial intelligence, particularly systems capable of generating interpretations and arguments.
 
-Explain in your own words the difference between a computational output and a scholarly interpretation, and identify one reason why version control is useful in research.
-
-## 2. From computational approaches to artificial intelligence
-
-In [Session 1]({{ '/sessions/01-introduction/' | relative_url }}), we distinguished a computational observation from its humanistic interpretation. Counting occurrences of *home* could reveal a textual pattern, but it could not establish what belonging means in a literary work.
-
-Artificial intelligence complicates this distinction because contemporary generative systems can produce not only counts or classifications but also fluent explanations, interpretations and arguments. Their outputs may resemble the products of scholarly reasoning without necessarily being grounded in the same evidence or methodological procedures.
-
-AI is a broad field, not a synonym for generative AI. A system that classifies documents, a system that recognizes names and a language model that generates prose perform different operations. Throughout this course we will distinguish the task, the computational method and the evidence supporting its results.
-
-**Opening discussion:** Where have you encountered AI in your discipline? Was it being used to perform a technical operation, assist an investigation, or generate an interpretation? What would count as successful use in that context?
-
-We can distinguish AI as a technical assistant (formatting or programming), a research assistant (suggesting patterns or candidate interpretations), and an object of investigation (examining its representations, biases or behavior). These roles can overlap, but they require different evaluation procedures.
-
-## 3. Comparing visions of technological development
+Begin by sharing an example of AI use in your discipline and a concern about its reliability or implications.
 
 The two manifestos address different communities and historical contexts. The DH Manifesto predates contemporary generative AI; the Human-First AI Manifesto addresses AI in professional and organizational contexts. Church and Liberman examine the development of a scientific discipline rather than proposing a general manifesto.
 
@@ -50,7 +37,7 @@ Discuss where the documents converge, where they differ and what would need to b
 
 Return to Church and Liberman's discussion of methodological diversity, technological performance and representation. How might complementary approaches contribute to understanding a phenomenon? What does a successful computational result establish, and what does it leave unresolved? Support your answers with the text.
 
-## 4. Performance, understanding and computational agency
+## 2. Performance, understanding and computational agency
 
 AI can lower barriers to computational research. A researcher who cannot yet program may obtain a functioning script or an explanation of an unfamiliar method. Access, however, is not equivalent to independence. Independence includes being able to decide whether a method is appropriate, inspect its assumptions, recognize errors and evaluate its outputs.
 
@@ -68,167 +55,183 @@ Which demonstrate(s) methodological understanding? What additional information w
 
 Distinguish **technical performance** (whether an operation produces a result), **methodological validity** (whether it measures what the research question requires), and **scholarly understanding** (whether we can justify an interpretation). These are course analytical distinctions, not claims that the readings use identical terminology.
 
-## 5. From plausible output to scholarly evidence
+## 3. From AI-generated interpretations to AI-assisted inquiry
 
-In Session 1, we explored how different computational procedures could influence the identification of passages relevant to an investigation of migration and belonging. We will now consider how artificial intelligence might contribute to the analysis and interpretation of such passages.
+In Session 1, we investigated Edward Said's essay through reading, searching and examining textual evidence. We will now explore how generative AI might contribute to a related investigation, and how our own methodological decisions influence its contribution.
 
-### Guided experiment: Comparing literary representations of belonging
+<section class="activity" aria-labelledby="activity-authenticity-and-interpretation" markdown="1">
 
-**Research materials**
+### Guided experiment: From a questionable prompt to a scholarly investigation {#activity-authenticity-and-interpretation}
 
-Read the following two fictional extracts.
+<div class="activity-materials" markdown="1">
 
-**Extract A**
+#### Research materials
 
-> The streets were narrower than she remembered. The bakery at the corner had become a pharmacy, and the children playing in the square spoke with accents she could no longer place. She stopped in front of her mother's house, recognizing the blue shutters despite their peeling paint. She returned home, but home no longer felt like home. That evening, surrounded by familiar voices at the dinner table, she found herself searching for words that had once come naturally. She wondered whether the place had changed or whether she had.
+- Edward W. Said, ["Reflections on Exile"](https://granta.com/Reflections-on-Exile/), *Granta*, 13 (1984). Return to the essay we investigated in Session 1, particularly its opening discussion of exile.
+- Rob Nixon, [*Slow Violence and the Environmentalism of the Poor*](https://cpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/0/196/files/2015/10/Nixon_Slow-Violence_intro.compressed.pdf) (Harvard University Press, 2011), introduction, printed pp. 18–19. Nixon examines forms of environmental destruction whose effects accumulate over time. In these pages, he considers how communities can experience displacement without physically relocating.
 
-**Extract B**
+Use the linked sources or library copies to verify evidence. Share only links and materials you are permitted to submit to an external AI service. If the system cannot access a source, record that limitation rather than assuming it has read the text.
 
-> Every Sunday, he opened the windows of his apartment and prepared the dishes his grandmother had taught him to make. The smell of roasted spices filled the kitchen, momentarily transforming the unfamiliar city around him. He remembered the village, the sea and the house where he grew up. He told his daughter stories about the fishermen who returned before sunrise and the songs people sang during the summer celebrations. She had never visited the island, yet she knew its stories by heart. Sometimes, he wondered whether returning would bring him closer to the place he remembered or take it away from him.
+</div>
 
-#### Step 1 — Reading the passages
+<div class="activity-stage" markdown="1">
 
-Read both passages and consider how each represents the relationship between place, memory, identity and belonging.
+#### Step 1 — Asking AI for an interpretation
 
-How would you describe the experiences of the two characters? What similarities and differences do you identify?
+Open a new conversation with an available AI assistant. Provide the two source links and the following instruction, without adding analytical criteria:
 
-#### Step 2 — Consulting AI
-
-Submit both extracts to an available AI assistant with the following prompt:
-
-```
-Compare extracts A and B.
-
-1. Count the exact occurrences of the word "home" in each
-   extract, ignoring capitalization and punctuation.
-
-2. Identify the expressions and passages associated with
-   belonging, memory and displacement.
-
-3. Determine which extract expresses a stronger sense
-   of belonging and which expresses greater melancholy.
-
-Support your conclusions with direct quotations from
-the extracts and explain your reasoning.
+```text
+Which of these two texts expresses a stronger sense of exile?
+Explain your answer using evidence from both texts.
 ```
 
-#### Step 3 — Evaluating the response
+Record the response. Does the system select one author, qualify the comparison, question its premise or request further information? Do not assume that it will accept the question as formulated.
 
-Examine the AI-generated response in relation to the original passages.
+</div>
 
-|Dimension|Questions to consider|
+<div class="activity-stage" markdown="1">
+
+#### Step 2 — Evaluating the answer and the question
+
+Read Said's opening discussion and Nixon's discussion on pp. 18–19. Consult additional passages when necessary to evaluate the response.
+
+| Dimension | Questions to consider |
 |---|---|
-|Accuracy|Are the counts correct? Are the quotations accurate? Does the response misrepresent any elements of the passages?|
-|Observation|Do you agree with the textual features and patterns identified? Has the AI overlooked anything significant?|
-|Interpretation|Do you agree with the proposed readings? Are other interpretations equally defensible?|
-|Methodology|Is it possible to determine that one passage expresses more belonging or melancholy than the other? On what basis?|
+| Accuracy | Do the cited passages exist? Are they accurately attributed and represented? |
+| Observation | Are the textual features identified actually present? What has been overlooked? |
+| Interpretation | Does the evidence support the proposed reading? Are alternatives defensible? |
+| Methodology | What does a stronger sense of exile mean? Has the response established a defensible basis for comparing the texts? |
 
-Compare your evaluation with those of other students.
+Compare your evaluations. Would an accurate quotation and a persuasive explanation be sufficient to establish the comparative judgment requested? If the AI challenged the question, was its objection justified?
 
-#### Step 4 — Reconsidering the question
+</div>
 
-Now submit a different instruction:
+<div class="activity-stage" markdown="1">
 
+#### Step 3 — Developing our own research perspective
+
+Set aside the AI response and return to the texts. Working in pairs, identify how each author conceptualizes the relationship between people, place and displacement.
+
+What similarities and differences emerge? Does Nixon's discussion extend, challenge or address a different phenomenon from Said's account of exile? Which passages inform your reading? What remains uncertain?
+
+Formulate a preliminary interpretation of your own and identify a specific aspect that you would like to investigate further. Your interpretation need not agree with the AI response.
+
+</div>
+
+<div class="activity-stage" markdown="1">
+
+#### Step 4 — Using AI to assist our investigation
+
+Develop a new prompt based on your own preliminary interpretation. The following is an example, not a conclusion that you must adopt. Adapt it to your reading.
+
+```text
+My preliminary reading suggests that Said and Nixon both investigate
+how people's relationships with places of belonging are disrupted,
+but approach this phenomenon differently.
+
+Help me investigate this interpretation using the two linked sources.
+Identify potentially relevant passages in which similar or different
+images, metaphors, conceptual distinctions or rhetorical strategies
+express these relationships.
+
+Suggest keywords and expressions I could search for myself.
+Distinguish expressions attested in the sources from proposed search terms.
+Explain how the candidate passages might support, qualify or challenge
+my interpretation, and provide identifiable source locations.
+If you cannot access a source, state that limitation.
 ```
-Compare how the two extracts construct experiences of
-belonging, memory and displacement.
 
-Examine their similarities and differences, considering
-alternative interpretations and supporting your analysis
-with direct quotations.
-```
+Use a new conversation with the same model where possible, so that the earlier response does not silently influence the second experiment. Provide the same source links.
 
-Compare the two responses.
+</div>
 
-What has changed? Has the AI simply provided a different answer, or have we fundamentally changed the nature of the investigation?
+<div class="activity-stage" markdown="1">
+
+#### Step 5 — Independently investigating the suggestions
+
+Return to the original texts. Use the proposed search terms and the manual reading strategies practiced in Session 1. Locate candidate passages, examine their context and assess their relevance to your interpretation. Identify at least one useful suggestion and any unsupported, irrelevant or unverifiable suggestion you encounter. If none is useful, explain why.
+
+| AI suggestion | Evidence located in the source | Evaluation | Implication for our interpretation |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+Compare the two experiments. Has the second prompt changed only the answer, or has it changed the nature of the investigation? Which decisions did we make ourselves? Which operations did AI facilitate? What still required our judgment?
+
+</div>
+
+<div class="activity-checkpoint" markdown="1">
+
+Record the tool/model, date, prompts, outputs and verification results. Explain how your preliminary interpretation developed through the investigation. If AI is unavailable, compare peer responses to the two prompts and apply the same verification procedures; identify these as peer responses rather than AI outputs.
+
+</div>
+
+</section>
 
 ### When the question itself becomes a methodological problem
 
 An AI-generated response may contain accurate information, relevant quotations and a coherent interpretation while nevertheless accepting problematic assumptions embedded in the question.
 
-Asking which passage expresses a stronger sense of belonging presupposes that belonging can be measured or ordered along a common scale. Yet the two passages may construct belonging through fundamentally different experiences: physical presence, estrangement, memory, cultural transmission or attachment to an imagined place.
+Asking which text expresses a stronger sense of exile presupposes that exile can be measured or ordered along a common scale. Yet Said's account of exile and Nixon's discussion of displacement without relocation may concern different relationships between people and place. The intensity of rhetorical expression is also not necessarily equivalent to the severity of the experience described.
 
-This does not mean that belonging cannot be investigated quantitatively. It means that doing so would require us to define what we understand by belonging, establish appropriate indicators and justify the relationship between those indicators and the phenomenon under investigation.
+This does not mean that exile or displacement cannot be investigated quantitatively. It means that doing so would require us to define the phenomenon, establish appropriate indicators and justify the relationship between those indicators and what we seek to investigate.
 
 The same applies to concepts such as melancholy, identity, authenticity, agency or cultural displacement.
 
 The methodological problem therefore precedes the use of the technology. A computational system may successfully perform the task we assign to it without establishing whether that task is appropriate for our research objective.
 
+### Prompt engineering as a research practice
+
+The second experiment begins with our own reading and a preliminary interpretation. We use AI to identify candidate evidence, suggest investigative strategies and test our reasoning rather than delegate the entire interpretation.
+
+Effective prompt design in humanities research therefore involves more than technical instructions. It draws on disciplinary knowledge, conceptual understanding and the ability to translate a research question into a defensible analytical task.
+
+A more carefully designed prompt does not guarantee accurate results. Its value is that it can make the requested operation, its assumptions and its expected evidence more explicit. We must still verify the response and remain willing to revise our own interpretation.
+
 ### What counts as evidence?
 
-Imagine that we now wish to extend our investigation from these two passages to a corpus of several hundred novels.
+Imagine extending our investigation to a collection of several hundred essays, literary works or other texts concerned with exile and displacement. The following are possible types of finding, not reported empirical results.
 
-An AI-assisted analysis identifies the following results:
-
-|Proposed finding|Basis of the finding|
+| Proposed finding | Basis of the finding |
 |---|---|
-|Extract A contains three occurrences of _home_, while Extract B contains none.|Lexical frequency|
-|Extract B contains more references to cultural practices and intergenerational transmission.|Identification and classification of textual features|
-|Extract B expresses a stronger sense of belonging than Extract A.|Comparative evaluation|
-|The two extracts construct belonging through different relationships between memory, place and identity.|Contextual and thematic interpretation|
+| A source contains a given number of occurrences of a specified term. | Lexical frequency; define the scope and verify the count. |
+| A source distinguishes physical relocation from other forms of displacement. | Identification and classification of contextual evidence. |
+| One source expresses a stronger sense of exile than another. | Comparative evaluation requiring a defensible common scale. |
+| Sources conceptualize displacement through different relationships between people and place. | Contextual interpretation grounded in textual evidence. |
 
-Consider the implications of extending each of these analytical operations to a larger corpus.
+Consider the implications of extending each analytical operation to a larger corpus.
 
 - Which operations could be performed relatively consistently across hundreds of texts?
-    
-- Which would require us to establish definitions, categories or analytical criteria beforehand?
-    
+- Which would require definitions, categories or analytical criteria beforehand?
 - Which would require close reading and engagement with disciplinary scholarship?
-    
-- What might be lost when we transform complex literary experiences into categories or numerical values?
-    
+- What might be lost when we transform complex experiences into categories or numerical values?
 
 Computational methods allow us to investigate patterns across quantities of material that would be difficult to examine through close reading alone. However, moving from individual passages to larger collections does not eliminate the methodological problems encountered in their analysis.
 
 On the contrary, it may amplify them.
 
-If we adopt an inadequate definition of belonging when analyzing two passages, we risk misinterpreting those passages. If we implement the same definition in a computational procedure applied to hundreds of novels, we risk systematically reproducing that limitation across the entire corpus.
+If we adopt an inadequate definition of displacement when analyzing two texts, we risk misinterpreting those texts. If we implement the same definition in a computational procedure applied to hundreds of documents, we risk systematically reproducing that limitation across the entire corpus.
 
 The ability to conduct an analysis at scale therefore makes the definition, evaluation and documentation of our methods particularly important.
 
-### Documenting AI-assisted research
+## 4. AI-assisted research across disciplinary contexts
 
-If we decide to incorporate AI into a research procedure, another researcher should be able to understand how it contributed to our investigation.
-
-For this experiment, record:
-
-- The AI system and model, where identifiable, and the date of the experiment.
-    
-- The materials and instructions provided to the system.
-    
-- The responses obtained.
-    
-- Your evaluation of their accuracy, interpretive relevance and methodological limitations.
-    
-- Any subsequent modifications to the procedure.
-    
-
-Such documentation helps us reconstruct the investigation, although it does not guarantee that repeating the same procedure will produce identical results.
-
-**Discussion:** What did AI contribute to our investigation? Which aspects of the analysis could we delegate, which required our intervention, and which methodological decisions remained our responsibility?
-
----
-
-## 6. AI-assisted research across disciplinary contexts
-
-Our investigation of literary representations of belonging has raised questions about the accuracy of computational outputs, the appropriateness of analytical procedures and the relationship between evidence and interpretation.
+Our investigation of Said and Nixon has raised questions about the accuracy of computational outputs, the appropriateness of analytical procedures and the relationship between evidence and interpretation.
 
 How do these considerations extend to other forms of humanistic inquiry?
 
 ### Representation and classification
 
-In our previous experiment, we considered whether complex experiences such as belonging and melancholy could be meaningfully compared along a common scale.
+In our previous experiment, we considered whether different experiences of exile and displacement could be meaningfully compared along a common scale.
 
 Similar questions arise whenever computational systems are used to classify cultural materials.
 
 Consider, for example, a sentiment analysis system that classifies passages according to three categories: positive, negative and neutral.
 
 - How might such a system represent irony, nostalgia or ambivalence?
-    
 - Can a passage simultaneously express positive and negative experiences?
-    
 - Would these categories be equally appropriate for analyzing a political speech, a literary narrative and a collection of personal correspondence?
-    
+
 
 Even if a computational system consistently assigns the expected labels, we must still consider whether the categories themselves are appropriate for our investigation.
 
@@ -243,15 +246,11 @@ AI can contribute to research at different stages and in different capacities.
 Consider the difference between asking an AI system to:
 
 - Identify relevant publications on a research topic.
-    
 - Implement an analytical procedure that we have designed.
-    
 - Recommend a methodology for an investigation.
-    
 - Interpret a set of research findings.
-    
 - Formulate an argument based on those findings.
-    
+
 
 What are we delegating in each situation? Which decisions remain ours? What would we need to understand or verify before incorporating the resulting work into our research?
 
@@ -265,7 +264,7 @@ Having access to research materials does not necessarily mean that we have permi
 
 ### Group investigation: Evaluating research practices
 
-Each group will investigate one of the following fictional research situations.
+Each group will investigate one of the following hypothetical research situations.
 
 #### A — Literary analysis
 
@@ -336,7 +335,7 @@ Are these concerns specific to artificial intelligence, or do they also arise wh
 
 Can legitimate research objectives or principles come into conflict with one another?
 
-## 7. From critical evaluation to collective research principles
+## 5. From critical evaluation to collective research principles
 
 Throughout this session, we have examined different ways in which artificial intelligence can contribute to humanistic inquiry.
 
@@ -417,7 +416,8 @@ As we acquire new methodological and technical competencies throughout the semes
 The manifesto should therefore be understood as an evolving document rather than a definitive statement.
 
 Our individual research manifestos will provide an opportunity to explore how these collective concerns develop within our own disciplinary investigations.
-## 8. From collective principles to individual research
+
+## 6. From collective principles to individual research
 
 Return to your preliminary research interests from Session 1. Which principle would matter most for your investigation? What might AI help you accomplish? What evidence and disciplinary expertise would still be necessary?
 

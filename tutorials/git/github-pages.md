@@ -8,7 +8,7 @@ permalink: /tutorials/git/github-pages/
 
 **Session 1 · Beginner · Browser only**
 
-A repository stores files. GitHub Pages makes selected files available as a website. You will publish a small fictional example, then change it and observe the result.
+A repository stores files. GitHub Pages makes selected files available as a website. You will publish a practice page, then change it and observe the result. The sample interest statement is not a source quotation.
 
 ## 1. Create a separate portfolio repository
 

@@ -9,23 +9,21 @@ permalink: /assignments/research-workspace/
 
 **Complete before Session 4.**
 
-This exercise consolidates the work begun during Session 3. Its objective is to establish the foundations of your research project, identify potential materials and situate your investigation within existing digital humanities practices and disciplinary scholarship.
+This exercise consolidates and continues the work begun during Session 3. Its objective is to establish the foundations of your research project, identify potential materials and situate your investigation within existing digital humanities practices and disciplinary scholarship.
 
 Build on the documents and activities developed in class rather than creating separate versions of the same work.
 
 ## 1. Establish your digital research environment
 
-By this stage, you should have three repositories associated with the course.
+By this stage, you should have two repositories associated with the course.
 
 |Repository|Expected status|
 |---|---|
 |Private research repository|Created, accessible to the instructor and associated with a functioning Codespace.|
 |Public portfolio repository|Created and associated with an accessible GitHub Pages website.|
-|Personal fork of the course repository|Created and synchronized with the original course repository.|
 
-Consult [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) if necessary.
+Consult [Managing your research repository]({{ '/tutorials/git/research-workflow/' | relative_url }}) if necessary.
 
-You may begin annotating your personal copy of the course materials or adding supplementary notes and resources. The organization and development of these materials are left to your discretion.
 
 Your research activities and individual instructor feedback must remain in your private research repository.
 
@@ -36,29 +34,11 @@ Complete or update the following documents in your private research repository.
 |File|Expected content|
 |---|---|
 |`README.md`|Brief research profile introducing your disciplinary background, research interests, previous experience with digital humanities and expectations.|
-|`exercises/01-projects.md`|Comparative examination of two digital humanities projects.|
 |`research/resources.md`|Investigation of at least two potential sources of research materials, including sample inspection and feasibility.|
 |`research/proposal.md`|Preliminary research proposal and bibliography.|
 |`research/manifesto.md`|Your existing [Session 2 research manifesto]({{ '/assignments/research-manifesto/'|relative_url }}).|
 
 Use Markdown to organize your documents clearly and consistently. Incorporate headings, paragraphs, lists, links and tables where appropriate.
-
-### Comparing digital humanities projects
-
-Select two digital humanities projects:
-
-- One relevant to your disciplinary interests.
-    
-- One that introduces you to an unfamiliar methodological or computational approach.
-    
-
-For each project, examine its research objectives, materials, methods, representation of information, presentation of evidence and digital interface.
-
-Consider what the project allows its audience to investigate or understand, as well as its methodological or practical limitations.
-
-Distinguish what you can directly observe from what you infer about the project's objectives and procedures.
-
-Conclude by identifying elements of these projects that might inform your own investigation or digital portfolio.
 
 ### Investigating potential research materials
 
@@ -95,11 +75,11 @@ Your proposal should address the following dimensions:
 
 ### Topic and disciplinary motivation
 
-Introduce the phenomenon you wish to investigate and explain its relevance to your disciplinary interests.
+Introduce the phenomenon you are already investigating and explain its relevance to your disciplinary interests.
 
 ### Research question
 
-Formulate a preliminary research question that identifies a meaningful and potentially investigable problem.
+Present your existing research question and identify an empirical question that computational methods might help investigate.
 
 ### Possible materials
 
@@ -176,7 +156,7 @@ The instructor will review your work and may contribute feedback directly to you
 
 Retrieve these contributions before continuing your research. Respond to feedback by developing and revising your original documents, preserving the history of both the feedback and your revisions.
 
-Consult [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) for synchronization and collaborative research procedures.
+Consult [Managing your research repository]({{ '/tutorials/git/research-workflow/' | relative_url }}) for synchronization and collaborative research procedures.
 
 ## 6. Prepare for Session 4
 
