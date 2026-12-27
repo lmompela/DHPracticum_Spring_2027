@@ -33,7 +33,7 @@ Compare academic sites such as [Lauren Tilton](https://www.laurentilton.com/) an
 
 Use plain HTML/CSS or a simple Jekyll theme. HTML frameworks include [Foundation](https://get.foundation/), [Bootstrap](https://getbootstrap.com/), [Tailwind CSS](https://tailwindcss.com/) and [Material Design](https://m3.material.io/). Jekyll themes include [Academic Pages](https://academicpages.github.io/), [Whiteglass](https://github.com/yous/whiteglass), [Hyde](https://jekyllthemes.io/theme/hyde), [Lanyon](https://jekyllthemes.io/theme/lanyon) and [Hitchens](https://jekyllthemes.io/theme/hitchens); browse [free Jekyll themes](https://jekyllthemes.io/free). These are optional examples, not requirements. Check each theme's maintenance, dependencies, accessibility and license. The repository also provides a [minimal Jekyll starter]({{ site.repository_url }}/tree/{{ site.repository_branch }}/templates/minimal-jekyll).
 
-Draft a navigation plan in `research/portfolio-plan.md`. Identify the audience, evidence, accessibility needs and publication constraints. Revisit it as findings emerge.
+Begin with the existing homepage and a linked manifesto page. Develop additional pages as the evidence and research argument mature. Use this guide as a reference, not a separate planning assignment.
 
 ## Further reading
 

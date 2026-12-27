@@ -20,14 +20,30 @@ Markdown lets you express the structure of a document in plain text. You already
 | `[Project Gutenberg](https://www.gutenberg.org/)` | Link with descriptive label |
 | `> Quotation` | Block quotation; include its source |
 
-## Try it
+## Block structure and spacing
 
-In your proposal, write a heading, a paragraph, a list of possible materials and a link to a source. Leave blank lines between blocks. Save and open Markdown Preview in VS Code. Change a heading from `##` to `#` and observe the hierarchy, then restore it.
+Leave blank lines between paragraphs, headings, lists, tables and fenced code blocks. Use heading levels to express hierarchy, not merely visual size.
 
-## AI-assisted formatting
+## Lists, tables and code
 
-Using a fictional or public-safe paragraph, ask an AI assistant to format it as Markdown without changing its wording. Compare the result against the original, including citations and qualifiers. Correct any unintended changes. If no AI service is available, compare with an instructor example. Record what you verified in your exercise notes. Do not send private research material to an AI service.
+Numbered lists begin with `1.`; unordered lists begin with `-`. Indent nested items consistently. A Markdown table uses pipes to separate cells and a delimiter row beneath the headings:
 
-**Check:** your document remains readable as plain text and the preview expresses the intended structure. Formatting is not evidence of scholarly quality.
+```markdown
+| Field | Description |
+| --- | --- |
+| Title | Work title |
+```
+
+Leave a blank line after the table before continuing with prose. Use single backticks for inline code and triple backticks for fenced code blocks. A language identifier after the opening fence can enable syntax highlighting.
+
+## Links and images
+
+Links use `[label](URL)` and images use `![alternative text](path)`. Relative paths can link files within a project. Provide meaningful alternative text for images and document source attribution.
+
+## Preview and verification
+
+Save the document and open Markdown Preview in VS Code. Different Markdown renderers may support different extensions. Check the rendered website as well as the editor preview when publishing.
+
+AI-assisted formatting should preserve wording, citations and qualifiers. Compare the result against the original and do not send restricted research materials to external services. Formatting is not evidence of scholarly quality.
 
 Further reading: [Getting Started with Markdown](https://programminghistorian.org/en/lessons/getting-started-with-markdown).

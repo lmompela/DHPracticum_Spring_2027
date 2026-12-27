@@ -7,7 +7,7 @@ permalink: /tutorials/python/environments/
 
 [← Tutorials]({{ '/tutorials/' | relative_url }})
 
-**Session 6 · Beginner · GitHub Codespaces**
+**Beginner · GitHub Codespaces**
 
 Throughout the remainder of the semester, we will use Python to develop computational procedures for investigating our research materials.
 
@@ -139,7 +139,7 @@ This distinction will become important when we begin working with Jupyter notebo
 
 ## 5. Install the required packages
 
-For Session 6, we will use three Python packages.
+The following three packages illustrate a typical text-analysis environment. Install only those required by your project.
 
 |Package|Purpose|
 |---|---|
@@ -195,7 +195,7 @@ Installation successful
 
 This verifies that the packages are available to the Python interpreter currently being used.
 
-You will learn more about imports and the functionality of these packages during Session 6.
+An import test verifies availability, not the correctness of a particular analytical procedure.
 
 ## 6. Python environments and Git
 
@@ -401,9 +401,9 @@ This procedure illustrates why we preserve the dependency specifications rather 
 You should not perform these steps again if your existing environment is functioning correctly.
 
 
-## 12. Record your configuration through Git
+## 10. Record your configuration through Git
 
-Before Session 6, preserve your environment configuration in your private research repository.
+Preserve your environment configuration in your research repository.
 
 From the repository root, inspect your changes:
 
@@ -433,29 +433,6 @@ git push origin main
 Verify that the configuration files are available in your private repository on GitHub.
 
 The `.venv` directory should remain in your Codespace and should not appear in your GitHub repository.
-
-## Before Session 6 — Checkpoint
-
-- I have created a Python virtual environment in my existing research Codespace.
-    
-- I know how to activate the environment.
-    
-- I have installed and verified NLTK, spaCy and ipykernel.
-    
-- I have configured my `.gitignore` file.
-    
-- I have recorded my package versions in `requirements.txt`.
-    
-- I have documented my Python version.
-    
-- I have committed and pushed the configuration files.
-    
-- I have stopped my Codespace.
-    
-
-You do not need to begin writing Python programs or experimenting with language-processing procedures before class.
-
-We will begin using this environment during Session 6.
 
 ## Further resources
 

@@ -3,7 +3,6 @@ layout: page
 title: Assignments
 permalink: /assignments/
 ---
----
 
 The practicum combines cumulative research assignments with session-based exercises that progressively develop your theoretical, methodological and technical competencies.
 
@@ -16,6 +15,12 @@ The semester culminates in an individual research project accompanied by a digit
 Your research paper will develop a scholarly argument grounded in disciplinary scholarship, research materials and computational evidence. Your digital portfolio will communicate selected dimensions of your investigation through an appropriate digital representation of your research.
 
 These complementary deliverables will develop progressively throughout the semester.
+
+### [Personal Research Manifesto]({{ '/assignments/research-manifesto/' | relative_url }})
+
+**Introduced in Session 2 · Developed throughout the semester**
+
+Develop a statement of your research principles, publish a provisional version in Session 5 and a final version in your portfolio, and submit a separate private critical commentary examining its scholarly foundations and development.
 
 ### Individual Research Project
 
@@ -37,7 +42,7 @@ Your portfolio should complement your research paper by making appropriate dimen
 
 It will include your research manifesto, selected representations of your research and a bibliography presenting the scholarly references collected throughout the semester.
 
-Detailed portfolio guidelines will be introduced as the semester progresses.
+Detailed portfolio guidelines will be introduced as the semester progresses. The research bibliography develops continuously through Zotero and supports these deliverables; it is not a separate assignment.
 
 ## Research Exercises
 
@@ -45,7 +50,7 @@ The research exercises consolidate the theoretical discussions and practical act
 
 They provide opportunities to experiment with computational methods, evaluate methodological decisions and progressively develop your individual research project.
 
-Complete each exercise in your existing private research repository unless otherwise indicated.
+Complete each exercise in your existing private research repository unless otherwise indicated. Where classroom work already uses your own materials, finish and develop that work rather than repeat it. Where classroom materials are shared, adapt relevant methods to your own investigation as appropriate.
 
 |Exercise|Introduced|Complete before|
 |---|---|---|

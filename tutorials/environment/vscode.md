@@ -15,24 +15,26 @@ VS Code is an editor, not a programming language. In Codespaces it displays and 
 
 *Illustrative diagram, not a live screenshot.*
 
-## Create a research document
+## 1. Navigate and edit files
 
-Open the Explorer on the left. Find the `research` folder created for your manifesto. If it does not exist, use New Folder to create it at the repository root. Right-click the folder, select New File and enter `proposal.md`. If the file already exists, open it instead of replacing it.
+Use Explorer to open existing files or create files and folders with the context menu. The filename extension helps VS Code identify the language or format. For example, `notes.md` is a Markdown document and `analysis.py` is a Python script. Open existing files rather than replacing them unintentionally.
 
-Type:
+Save with File → Save (Ctrl+S or Cmd+S). Open multiple files in editor tabs to compare them.
 
-```markdown
-# Preliminary research proposal
+## 2. Preview Markdown
 
-## Research question
+Open a `.md` file. Use the Command Palette (F1 or Ctrl+Shift+P / Cmd+Shift+P) and select **Markdown: Open Preview to the Side**. The editor displays the source; the preview displays its formatted representation.
 
-How is belonging represented in selected novels?
-```
+## 3. Search and navigate
 
-Save using File → Save (Ctrl+S or Cmd+S). Open the Command Palette (F1, or Ctrl+Shift+P / Cmd+Shift+P) and choose **Markdown: Open Preview to the Side**. Compare the source and rendered heading.
+Use Ctrl+F or Cmd+F to search the current file. Use the Search panel to search across the workspace. Review matches before using replacement operations across multiple files.
 
-Open Terminal → New Terminal. Type `git status` and press Enter. The terminal is where commands run; typing in the editor only changes a document.
+## 4. Use the terminal
 
-**Check:** you can find the file in Explorer, see the formatted heading, and identify the new or modified file in Git status. Saving does not create a commit.
+Select Terminal → New Terminal. Commands such as `pwd` and `git status` execute in the terminal, not in the document editor. Check your working directory before running commands that access files.
 
-If the preview is missing, confirm the filename ends in `.md`. If the terminal reports a different folder, ask the instructor before continuing. No extensions or interpreter configuration are required today.
+## 5. Extensions and source control
+
+The Extensions panel provides additional language and tool support. Install trusted extensions only when needed. The Source Control panel displays Git changes; saving a file does not create a commit. See [Terminal Git]({{ '/tutorials/git/git-terminal/' | relative_url }}) for recording changes.
+
+For more information, consult the [VS Code documentation](https://code.visualstudio.com/docs).

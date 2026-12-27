@@ -7,9 +7,9 @@ permalink: /tutorials/python/jupyter/
 
 [← Tutorials]({{ '/tutorials/' | relative_url }})
 
-**Session 6 · Beginner · GitHub Codespaces**
+**Beginner · GitHub Codespaces**
 
-Throughout the remainder of the semester, we will use Jupyter notebooks to develop, execute, document and evaluate computational procedures.
+Jupyter notebooks support the development, execution, documentation and evaluation of computational procedures.
 
 This tutorial introduces the notebook interface and the fundamental operations required to work with computational notebooks in Codespaces.
 
@@ -46,7 +46,9 @@ Although we will primarily work with Python notebooks, Jupyter also supports oth
 
 Open the Codespace associated with your private research repository.
 
-Locate the assigned `.ipynb` file in the Explorer and click on it.
+To open an existing notebook, locate its `.ipynb` file in the Explorer and click on it. If the file is elsewhere, download it first (for example, use the download or Raw option in its source repository), then upload it into the desired Codespaces directory using the Explorer. Check that the filename ends in `.ipynb`, not `.html` or `.txt`.
+
+To create a new notebook, open the Command Palette (`Ctrl+Shift+P`) and select **Jupyter: Create New Jupyter Notebook**. Save the notebook with an `.ipynb` filename in your project. If the command is unavailable, enable the Jupyter extension as described below.
 
 Codespaces should open the file using its notebook interface rather than displaying the underlying file contents.
 
@@ -251,8 +253,8 @@ Consider the following repository structure:
 
 ```
 research-repository/
-├── exercises/
-│   └── 04/
+├── analysis/
+│   └── notebooks/
 │       └── research-analysis.ipynb
 └── research/
     └── corpus/
@@ -260,13 +262,13 @@ research-repository/
         └── derived/
 ```
 
-If the notebook's working directory is `exercises/04/`, the relative path to the derived research materials is:
+If the notebook's working directory is `analysis/notebooks/`, the relative path to the derived research materials is:
 
 ```
 ../../research/corpus/derived/
 ```
 
-The first `..` refers to the parent directory, `exercises/`.
+The first `..` refers to the parent directory, `analysis/`.
 
 The second `..` refers to the repository root.
 
@@ -354,23 +356,23 @@ When you reopen a notebook, previously saved outputs may still be visible even t
 
 Do not assume that a visible output necessarily corresponds to the current version of the code.
 
-### Preserve a guided investigation
+### Duplicate or version a notebook
 
-When an assignment requires you to adapt a classroom notebook to your individual research materials, preserve the original guided investigation.
+When adapting an existing notebook, decide whether to preserve a separate copy or use Git history to retain the earlier version. Commit the original before modifying it.
 
 You can duplicate a notebook using the Codespaces Explorer or the Bash `cp` command.
 
 For example, from the root of your research repository:
 
 ```
-cp exercises/04/corpus-analysis.ipynb exercises/04/research-analysis.ipynb
+cp analysis/notebooks/original.ipynb analysis/notebooks/revised.ipynb
 ```
 
 Open the new notebook and make your modifications there.
 
 This allows you to preserve the classroom investigation while developing a separate application to your own research materials.
 
-You do not need to create a new notebook file for every minor revision. Git will preserve the version history of each notebook.
+You do not need a new file for every revision. Git preserves committed versions of the same notebook; use separate files when both analyses need to remain independently available.
 
 ## 11. Verify the reproducibility of your notebook
 

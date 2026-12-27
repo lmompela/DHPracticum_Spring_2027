@@ -16,10 +16,12 @@ Continue the investigation begun during [Session 4]({{ '/sessions/04-digital-mat
 | --- | --- |
 | `research/corpus/README.md` | Corpus purpose, research units, selection criteria, inspection observations, limitations and documented transformations. |
 | `research/corpus/metadata.tsv` | Preliminary provenance records corresponding to the selected materials. |
-| `research/corpus/raw/` | Small sample of permitted source materials, approximately two to five documents or an equivalent sample. |
+| `research/corpus/raw/` | Small sample of permitted source materials, approximately two to five documents, or a single substantial work or equivalent sample appropriate to your research units. |
 | `research/corpus/derived/` | Derived representations, only where necessary. |
 
 If materials cannot appropriately be stored in GitHub or Codespaces, document their locations and access constraints instead and discuss alternatives with the instructor. Empty directories need not appear in Git.
+
+Explain in the corpus README what inspection of your own materials revealed about their suitability for your question, which transformations are necessary (if any), and what remains unresolved. Distinguish observations about classroom practice files from observations about your own corpus. Do not repeat a transformation merely to demonstrate a command.
 
 ## Before submitting
 

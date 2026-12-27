@@ -31,6 +31,9 @@ exclude:
   - session-01-beginner.zip
   - session-02-revision/
   - session-03-revision/
+  - dh-practicum-authentic-materials/
+  - dh-practicum-authentic-materials.zip
+  - sessions/06-corpus-analysis/notebooks/teaching-data/raw/
 github.repo:         https://github.com/lmompela/DHPracticum_Spring_2027
 
 # About/contact

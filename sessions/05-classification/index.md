@@ -4,7 +4,7 @@ title: Session 5 — Classification, Metadata and Structured Representation
 permalink: /sessions/05-classification/
 central_question: "How do the categories and structures we impose on research materials shape what we can discover and communicate about them?"
 prep_id: read-and-discuss
-section_level: 3
+section_level: 2
 ---
 ---
 
@@ -30,6 +30,8 @@ As you read, consider how the materials you have begun collecting are already cl
 
 ### Accompanying resources
 
+- [Building and organizing a multipage website]({{ '/tutorials/web/website-navigation/' | relative_url }}) — step-by-step guidance for creating pages, connecting navigation and sharing a stylesheet.
+
 - [HTML and CSS for structured research documents]({{ '/tutorials/web/html-css/' | relative_url }}) — practical reference for today's activities.
     
 - Turkel, William J., and Adam Crymble. “[Understanding Web Pages and HTML](https://programminghistorian.org/en/lessons/viewing-html-files).” _Programming Historian_, 2012.
@@ -38,22 +40,14 @@ As you read, consider how the materials you have begun collecting are already cl
     
 - [Portfolio examples and design guidance]({{ '/tutorials/web/portfolio-design/' | relative_url }}) — scholarly communication and website organization.
     
-- [Managing your research and course repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) — collaborative research procedures.
+- [Managing your research repositories]({{ '/tutorials/git/research-workflow/' | relative_url }}) — collaborative research procedures.
     
 
 ## 1. Classification as scholarly inquiry
 
-In Session 3, we encountered classification as one of Burdick et al.'s five building blocks of digital scholarship.
+In Session 3, we encountered classification as one of Burdick et al.'s five building blocks of digital scholarship. In Session 4, we examined how digitization produces representations of research objects. We began constructing preliminary research corpora by selecting, acquiring, inspecting and organizing digital materials. Classification now allows us to distinguish and relate those objects according to properties relevant to an investigation.
 
-In Session 4, we examined how digitization produces representations of research objects. We began constructing preliminary research corpora by selecting, acquiring, inspecting and organizing digital materials.
-
-Classification now allows us to distinguish and relate those objects according to properties relevant to an investigation.
-
-Sperberg-McQueen (2016) discusses classification in terms of grouping objects by shared properties and distinguishing them by relevant differences.
-
-The choice of properties depends on the purpose of the classification.
-
-A collection of novels can be organized by publication date, language, genre, author or narrative perspective. Each arrangement supports different questions; none exhausts the collection's possible meanings.
+Sperberg-McQueen (2016) discusses classification in terms of grouping objects by shared properties and distinguishing them by relevant differences. The choice of properties depends on the purpose of the classification. A collection of novels can be organized by publication date, language, genre, author or narrative perspective. Each arrangement supports different questions; none exhausts the collection's possible meanings.
 
 |Research area|Objects|Possible classification criteria|
 |---|---|---|
@@ -99,11 +93,7 @@ It must specify:
 - The treatment of uncertainty and ambiguous cases.
     
 
-Consider a corpus of newspaper articles about migration.
-
-Classifying entire articles by topic is different from classifying individual passages according to their representations of migrants.
-
-The distinction concerns not only the categories we use but also the units to which those categories apply.
+Consider a corpus of newspaper articles about migration. Classifying entire articles by topic is different from classifying individual passages according to their representations of migrants. The distinction concerns not only the categories we use but also the units to which those categories apply.
 
 ### Structures of classification
 
@@ -117,135 +107,70 @@ Sperberg-McQueen examines different ways of organizing categories and determinin
 |Multidimensional|Genre, period and narrative perspective recorded independently|
 |Prototype-based|Membership assessed through resemblance to typical examples|
 
-An ordinal classification establishes an order, but not necessarily equal distances between categories.
+**An ordinal classification** establishes an order, but not necessarily equal distances between categories. **A hierarchy** expresses relationships between broader and narrower categories. 
 
-A hierarchy expresses relationships between broader and narrower categories.
+**Independent dimensions** allow the same object to be described according to several properties. **A classification scheme** may also require exclusive membership or permit multiple labels. These are methodological decisions, not universal properties of classification.
 
-Independent dimensions allow the same object to be described according to several properties.
+<section class="activity" aria-labelledby="activity-authentic-classification" markdown="1">
 
-A classification scheme may also require exclusive membership or permit multiple labels. These are methodological decisions, not universal properties of classification.
+### Activity: From the work to its research affordances {#activity-authentic-classification}
 
-### Activity: Classifying an ambiguous research object
+#### Materials
 
-**Research material**
+Work in groups. Each group examines one of the following works, then shares its findings. Use the Tacitus resources as our common reference point from Sessions 1 and 4.
 
-Consider the following fictional document:
+- Tacitus, *Agricola*, chapter 30: [manuscript facsimile](https://viewer.lib.harvard.edu/viewer/URN-3:FHCL:29001770?n=123&canvasId=https%3A%2F%2Fnrs.lib.harvard.edu%2FURN-3%3A29001770%3AMANIFEST%3A3%2Fcanvas%2Fcanvas-drs%3A425333433), [edited Latin with notes and vocabulary](https://dcc.dickinson.edu/tacitus-agricola/30), [English translation](https://moderntranslationproject.com/tacitus/agricola/church-brodribb/agricola/).
+- Walter Benjamin, *On the Concept of History*, thesis IX: [English translation by Harry Zohn](https://www.columbia.edu/itc/film/gaines/historiography/Benjamin.pdf). Distinguish Benjamin's text from Klee's painting discussed in it.
+- James Baldwin, interview with Kenneth Clark: [archival record](https://okra.stanford.edu/link/document630624-039) and [recording](https://www.youtube.com/watch?v=zhop-eFB0sI). Distinguish recording, broadcast, transcription and archival description; verify dates separately.
+- Edward Said, [*Reflections on Exile*](https://granta.com/Reflections-on-Exile/).
+- Rob Nixon, [*Slow Violence and the Environmentalism of the Poor*, introduction](https://cpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/0/196/files/2015/10/Nixon_Slow-Violence_intro.compressed.pdf), especially pp. 18–19.
 
-A newspaper published in 1895 contains a satirical dialogue between two fictional characters discussing emigration. One character presents departure as an opportunity, while the other questions whether leaving one's homeland can ever lead to a better life.
+#### Stage 1 — Read the work
 
-The dialogue appears in the newspaper's political commentary section.
+Read the relevant passage or listen to a relevant segment. Identify the creator, title, form, original medium and central argument or concern. Locate evidence for your interpretation. Do not assume that every work addresses exile in the same sense.
 
-**Step 1 — Establish an initial classification**
+#### Stage 2 — Read beyond the work
 
-Consider the following possible categories:
+Investigate the historical and intellectual context, publication circumstances and related works. Distinguish information supplied by the resource from information obtained through additional scholarly research.
 
-- Journalism
-    
-- Fiction
-    
-- Satire
-    
-- Political discourse
-    
-- Migration narrative
-    
+#### Stage 3 — Read the resource as a system of description
 
-If you were required to select only one category, which would you choose?
+Examine how the platform describes, enriches and organizes the work. Tacitus's work, for instance, is distinct from a surviving manuscript, its scanned images, an edited Latin text and a translation. Notes and vocabulary are additional editorial contributions, not properties of the original work.
 
-Explain the criteria underlying your decision.
+| Layer | What to investigate |
+| --- | --- |
+| Canonical description | Creator, title, work date, genre, original medium |
+| Contextual description | Historical circumstances, intellectual context, related works |
+| Representation | Edition, translator, transcription, digitization, language, format |
+| Editorial enrichment | Notes, definitions, commentary, linked objects |
+| Access and functionality | Search, navigation, download, structured data, access and reuse constraints |
+| Analytical description | Researcher-defined themes, rhetorical features and evidence locations |
 
-**Step 2 — Reconsider the structure of the classification**
+These layers are our working framework, not a taxonomy proposed by Sperberg-McQueen. Apply his discussion of classification structures to the properties within them: which values are nominal, ordered, hierarchical or overlapping? Which describe a work, a representation, a platform or a passage? Who assigned them?
 
-Do these categories describe the same properties of the document?
+#### Stage 4 — Compare resources
 
-Consider whether some refer to its publication context, others to its literary form, its communicative purpose or its thematic content.
+Record what is actually present, what is absent after inspection, what remains unknown and what is not applicable.
 
-Propose a classification that distinguishes these dimensions.
+Our common angle is power, place and displacement. What does each work contribute? Which comparisons are supported by the evidence? Which are complicated by differences in genre, language, medium or historical context?
 
-|Dimension|Possible value or values|Assignment criteria|
-|---|---|---|
-|Publication context|||
-|Literary or discursive form|||
-|Communicative purpose|||
-|Thematic content|||
+| Resource | Description and enrichment | Enabled operations | Missing or inaccessible information | Contribution to the common inquiry |
+| --- | --- | --- | --- | --- |
+| Tacitus | | | | |
+| Benjamin | | | | |
+| Baldwin | | | | |
+| Said | | | | |
+| Nixon | | | | |
 
-**Step 3 — Connect classification to research objectives**
+What could a researcher do with one resource that is difficult with another? Would adding a transcript, aligned translation, searchable text, annotations or downloadable metadata enable new questions? What expertise and editorial decisions would those additions require?
 
-Imagine that three researchers investigate this document:
+</section>
 
-- A literary scholar studying representations of exile.
-    
-- A historian examining political debates about emigration.
-    
-- A cultural studies researcher investigating satire in the press.
-    
+## 3. Metadata and the production of knowledge
 
-Would they necessarily require the same classification scheme?
+Classification schemes are historically and culturally situated. Categories inherited from archives, institutions or scholarly traditions may reflect assumptions that a researcher wishes to examine rather than reproduce. Borges and Foucault offer complementary perspectives on the contingency of systems of ordering.
 
-What comparisons would each scheme make possible?
-
-### Discussion
-
-Does introducing additional dimensions necessarily improve a classification?
-
-When might a simpler classification be preferable?
-
-How should we document a case for which the available evidence does not support a clear decision?
-
-## 3. Classification and the production of knowledge
-
-Classification schemes are historically and culturally situated.
-
-Categories inherited from archives, institutions or scholarly traditions may reflect assumptions that a researcher wishes to examine rather than reproduce.
-
-The optional readings by Borges and Foucault offer complementary perspectives on the contingency of systems of ordering. An unfamiliar system of categories can make familiar classifications appear less self-evident.
-
-Consider a collection of multilingual literary works.
-
-Classifying each work according to a single language facilitates comparisons between linguistic traditions. However, it may obscure multilingual passages, translation practices or interactions between languages.
-
-An alternative scheme could record the primary language of a work while identifying additional languages at the passage level.
-
-This is not simply a more detailed version of the first scheme. It changes the units and questions available to the researcher.
-
-### Explore your research materials
-
-Return to one of the digital collections or DH projects you examined in previous sessions.
-
-Investigate its existing categories, filters or organizational structures.
-
-- Who appears to have established these categories?
-    
-- Are they categories used by the people represented, by the institution responsible for the collection, or by researchers?
-    
-- What distinctions do they make visible?
-    
-- What distinctions might they obscure?
-    
-
-Consider whether your own research would reproduce these categories or introduce alternative ones.
-
-### Connection to AI and NLP
-
-Automated classification does not eliminate these methodological decisions.
-
-A system that classifies documents by topic, sentiment or genre assigns labels from a particular inventory.
-
-Before interpreting its output, we must understand what those labels represent, whether they are appropriate for the research question and how ambiguous cases are handled.
-
-The ability of a system to assign a label does not establish the scholarly validity of that label.
-
-We will return to these questions when examining computational classification and evaluating NLP outputs.
-
-## 4. Metadata: describing research objects
-
-Classification assigns objects to categories. Metadata describes objects through explicitly selected properties.
-
-These activities overlap: a genre field both describes and classifies a document.
-
-Drucker's discussion of metadata, markup and data description provides a framework for examining how these representational decisions shape digital scholarship.
-
-A metadata model specifies the fields used to describe objects, the meanings of those fields, the values they may contain and the relationships between records.
+Return to our comparison: which distinctions were supplied by the platform, which did we introduce, and which were unavailable? A metadata model makes selected properties explicit through fields, values and relationships. It can enable comparisons while obscuring properties it does not represent.
 
 For example, the following dates may all be associated with a literary work:
 
@@ -261,75 +186,17 @@ For example, the following dates may all be associated with a literary work:
     
 
 Recording all these properties under a single field named `date` may introduce ambiguity.
-
 Conflating them could produce misleading historical comparisons.
-
-### From research objects to structured records
-
-Return to our fictional newspaper document.
-
-A preliminary description might include the following fields:
-
-|Field|Value|
-|---|---|
-|`document_id`|DOC001|
-|`publication_year`|1895|
-|`publication_medium`|Newspaper|
-|`literary_form`|Fictional dialogue|
-|`communicative_purpose`|Political satire|
-|`theme`|Migration|
-|`creator`|Unknown|
-|`rights`|Unknown|
-
-This record makes certain properties explicit while leaving others unrepresented.
-
-Notice that `Unknown` does not mean that the document has no creator. It means that the creator has not been identified.
-
-Similarly, unknown rights information does not establish permission to reuse a document.
 
 ### Read and discuss
 
-Return to Drucker's Chapter 4.
+Return to Drucker's Chapter 4. How do metadata and markup make relationships explicit? Which assumptions underpin the representations we examined? What becomes difficult to retrieve when a field or relationship is absent?
 
-- How do metadata and markup contribute to the description of research materials?
-    
-- Identify an example from the reading and explain the assumptions behind its representation.
-    
-- What information might become difficult to recover if a metadata model does not provide an appropriate field for it?
-    
+Automated classification inherits these problems. A system may assign a label consistently without establishing that the category is appropriate for the research question.
 
-### Activity: Examining your preliminary corpus metadata
+## 4. Bibliographic metadata as structured data
 
-Open the `research/corpus/metadata.tsv` file you created following Session 4.
-
-Examine the fields and values associated with your preliminary research materials.
-
-Identify:
-
-- A field that describes a property of the original material.
-    
-- A field that describes its digital representation.
-    
-- A field that documents provenance or acquisition.
-    
-- A field that could support comparisons between documents.
-    
-- A property that your current metadata does not adequately represent.
-    
-
-Consider whether some fields need more precise names or definitions.
-
-For example, should `date` become `publication_year`, `creation_date` or `edition_date`?
-
-Document meaningful changes to your metadata model in `research/corpus/README.md`.
-
-Your metadata structure is provisional and may evolve as your investigation develops.
-
-## 5. Bibliographic metadata as structured data
-
-Your Zotero collection is itself a structured dataset.
-
-Although we initially encountered Zotero as a tool for collecting references and generating bibliographies, we can now examine it as a practical implementation of classification and metadata.
+Your Zotero collection is itself a structured dataset. Although we initially encountered Zotero as a tool for collecting references and generating bibliographies, we can now examine it as a practical implementation of classification and metadata.
 
 |Zotero component|Function|
 |---|---|
@@ -340,413 +207,59 @@ Although we initially encountered Zotero as a tool for collecting references and
 |Related items|Establish relationships between records.|
 |Citation styles|Determine how selected metadata are presented to readers.|
 
-Different item types require different descriptive structures.
+Different item types require different descriptive structures. A book may have a publisher and an edition. A journal article may have a volume, issue and page range. A book chapter may require information about both its author and the editors of the containing volume.
 
-A book may have a publisher and an edition. A journal article may have a volume, issue and page range. A book chapter may require information about both its author and the editors of the containing volume.
+### Activity: From source to bibliographic record
 
-### Activity: From bibliographic record to formatted reference
+Open Zotero. Import Said's [essay](https://granta.com/Reflections-on-Exile/) using the Connector, and locate Nixon's book through the [publisher's record](https://www.hup.harvard.edu/books/9780674072343) or your library catalogue. Verify the edition against the introduction we examined. If automatic import fails, create the appropriate item manually. Consult the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}).
 
-Open your Zotero research collection on your personal computer.
-
-Select two references of different item types, such as a book and a journal article.
-
-**Step 1 — Examine the underlying metadata**
-
-Compare the fields associated with the two records.
-
-Which fields do they share? Which are specific to their item types?
-
-Verify the information against the original publications and correct any inaccuracies.
-
-**Step 2 — Compare different representations**
-
-Select one reference and use Zotero's **Create Bibliography from Item** function.
-
-Generate a formatted reference using two different citation styles, such as APA and MLA or Chicago.
-
-Select **Copy to Clipboard** and paste the two versions into a temporary document for comparison.
-
-What changes between the two representations?
-
-Consider author names, publication dates, punctuation, ordering and the information selected for display.
-
-**Step 3 — Organize your scholarly resources**
-
-Consider how collections and tags could help you navigate your developing bibliography.
-
-For example, a publication might simultaneously be relevant to:
-
-- Your disciplinary research question.
-    
-- Corpus construction.
-    
-- Computational methodology.
-    
-- Research ethics.
-    
-
-Unlike an exclusive classification, Zotero tags allow a reference to be associated with several categories.
-
-Experiment with a small number of meaningful tags if they support your research practices.
-
-### Discussion
-
-Does changing the citation style change the underlying bibliographic record?
-
-What happens when a reference is assigned the wrong item type?
-
-Why is correcting the underlying metadata preferable to manually correcting each formatted citation?
-
-The distinction between stored information and its presentation will become particularly important when we examine HTML and CSS.
+Compare the item types and fields. Which describe the work and which describe the version accessed? Correct imported metadata using the source records. Generate two citation styles for one item and compare the displayed information. Does the underlying record change? Why is correcting metadata preferable to correcting each formatted reference?
 
 ## Break
 
-## 6. From classification to markup
+## 5. Apply classification and markup to your research corpus
 
-Markup makes selected structures and relationships within a document explicit.
+Open your private research Codespace. Follow our established [research workflow]({{ '/tutorials/git/research-workflow/' | relative_url }}) before editing.
 
-In Session 4, we encountered a simplified example of structured dramatic dialogue. By explicitly identifying speakers, markup made certain relationships available for computational investigation.
+Review `research/corpus/metadata.tsv` and `research/corpus/README.md`. Identify one missing property relevant to your question and one field whose definition could be more precise. Distinguish source descriptions from your analytical labels.
 
-Today, we will examine HTML as a language for representing the structure of web documents.
+Choose two meaningful classification dimensions and define their units, values, assignment criteria, multiple-label policy and treatment of uncertainty in `research/classification.md`. Test them on up to three available units. Document any revisions to metadata in the corpus README.
 
-HTML describes elements and their relationships. CSS determines how those elements are presented.
+### Quick activity: Structure and presentation
 
-A heading, paragraph or quotation is not merely a visual arrangement. Its markup can communicate its role to browsers, assistive technologies and computational tools.
+HTML makes document structure explicit; CSS controls presentation. Consult the [HTML and CSS reference]({{ '/tutorials/web/html-css/' | relative_url }}) for syntax and examples. Inspect the [Dickinson edition](https://dcc.dickinson.edu/tacitus-agricola/30) using browser developer tools to identify a heading, link, nested element and class.
 
-### Inspect an existing web document
+In your private repository, create a small HTML representation of one or two of your own corpus records in `research/corpus/derived/web/index.html`, with `style.css` beside it. Use the reference's HTML skeleton and replace its illustrative content with your actual title, metadata, source link and, if permitted, an excerpt. Preserve `raw/` unchanged. Use a heading, an article with a unique ID, a shared class and a linked stylesheet. Modify a CSS rule and observe the difference between changing structure and changing presentation.
 
-Open a DH project or digital collection that you have previously examined.
+Preview only the web directory, not the repository root:
 
-Use your browser's **View Page Source** or **Inspect** function.
-
-Locate examples of:
-
-- A heading.
-    
-- A paragraph.
-    
-- A link.
-    
-- An element with a class or ID.
-    
-- An element contained within another element.
-    
-
-The original page source and the live Document Object Model (DOM) may differ, particularly when a website uses scripts to modify its contents.
-
-For now, focus on identifying how the information displayed to readers is represented structurally.
-
-### Understanding HTML elements
-
-Consider the following simplified representation of our fictional newspaper document:
-
-```
-<article id="doc-01" class="document" lang="en">
-  <h2>A satirical dialogue on migration</h2>
-  <p class="metadata">1895 · Newspaper</p>
-  <blockquote>
-    Is departure the only promise of a better life?
-  </blockquote>
-</article>
-```
-
-The `article` element groups related information.
-
-The `h2` element identifies a heading, while `blockquote` identifies an extended quotation.
-
-The `id` attribute identifies a particular element within the page. The `class` attribute allows multiple elements to share a common grouping.
-
-The `lang` attribute identifies the language of the content.
-
-Elements contained within other elements form a hierarchical structure. This structure allows computational tools to identify and retrieve particular kinds of information.
-
-HTML is not a complete scholarly encoding system. Other markup languages, such as TEI, support more specialized distinctions relevant to textual scholarship.
-
-## 7. Guided activity: Representing research materials in HTML
-
-Open the Codespace associated with your private research repository.
-
-Check the state of your repository and retrieve instructor contributions using our established [research workflow]({{ '/tutorials/git/research-workflow/' | relative_url }}).
-
-Consult the [HTML and CSS tutorial]({{ '/tutorials/web/html-css/' | relative_url }}) throughout this activity.
-
-### Stage 1 — Establish the workspace
-
-From the root of your repository, create the directory for today's exercise.
-
-```
-mkdir -p exercises/03
-cd exercises/03
-touch index.html style.css README.md
-```
-
-Locate the three files in the Explorer.
-
-We will use `index.html` to represent our research materials, `style.css` to control their presentation and `README.md` to document our observations.
-
-### Stage 2 — Create a structured document
-
-Open `index.html` and enter the following content.
-
-The documents and quotations in this example are fictional.
-
-```
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Representations of migration</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <main>
-    <h1>Representations of migration</h1>
-
-    <p>A collection of fictional research examples.</p>
-
-    <article id="doc-01" class="document satire">
-      <h2>A satirical dialogue</h2>
-
-      <p class="metadata">
-        1895 · Newspaper · Political satire
-      </p>
-
-      <blockquote>
-        Is departure the only promise of a better life?
-      </blockquote>
-    </article>
-
-    <article id="doc-02" class="document correspondence">
-      <h2>A letter from exile</h2>
-
-      <p class="metadata">
-        1902 · Personal correspondence
-      </p>
-
-      <blockquote lang="es">
-        Volver a casa parecía imposible.
-      </blockquote>
-    </article>
-  </main>
-</body>
-</html>
-```
-
-Examine the relationships between the elements.
-
-Which properties of the research documents are represented through their textual contents? Which are represented through HTML attributes?
-
-Why do both records share the class `document` but have different IDs?
-
-What additional distinctions could be represented through classes or other attributes?
-
-### Stage 3 — Preview the document
-
-Save the file.
-
-From the terminal, while located inside `exercises/03`, start a simple web server:
-
-```
+```bash
+cd research/corpus/derived/web
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-This uses Python's built-in HTTP server to make the files in the current directory available for browser preview.
+When you are done, stop the server with Ctrl+C. Document the transformation and any relevant observations in the corpus README.
 
-Open the **Ports** panel in Codespaces.
+## 6. Develop your public research portfolio
 
-Locate port `8000`, ensure that its visibility is **Private**, and open its forwarded address in your browser.
+Open your **public portfolio repository**, not the private research repository. Consult the [portfolio design guide]({{ '/tutorials/web/portfolio-design/' | relative_url }}) and [GitHub Pages tutorial]({{ '/tutorials/git/github-pages/' | relative_url }}).
 
-If the preview does not load, consult the instructor before changing the server configuration or port visibility.
+### Establish two pages
 
-Compare the HTML source in the editor with the rendered page in the browser.
+Follow the [Building and organizing a multipage website]({{ '/tutorials/web/website-navigation/' | relative_url }}) tutorial to create and connect the pages in your existing website. Use the plain HTML instructions if you followed our Session 1 setup; use the Jekyll alternative only if your website already uses Jekyll.
 
-What information is visible to readers? What information remains part of the underlying document structure?
+Develop the existing homepage with a research title, disciplinary context, research question and a concise explanation of the project's purpose. Create a separate Manifesto page containing a public-facing version of your current principles and relevant references. It is provisional and will evolve. Do not publish private commentary, feedback or restricted materials.
 
-Do not make the forwarded port public.
+Keep the site's existing publishing configuration. If it uses plain HTML, create `manifesto.html` alongside `index.html` and link both pages through a shared navigation menu. If it uses Jekyll, create a Markdown page using the existing layout and navigation conventions; use relative links appropriate to the site's base URL. Do not replace a working theme merely to complete this activity.
 
-When you have finished previewing the page, stop the server using `Ctrl+C` in the terminal.
+### Design and publish
 
-### Stage 4 — Extend the representation
+Choose consistent typography, spacing, colors and navigation. Use the HTML/CSS reference to understand or modify the presentation where appropriate. Preview the pages, test links and narrow-screen readability, commit and publish using your existing Pages configuration. Verify the live website. Ask a peer whether they can locate the research question and manifesto.
 
-Add a third fictional research document.
+A future Materials or Evidence page could present selected metadata, annotations and research findings. Discuss what it might contain, but defer building it until we have developed the analytical structures and skills needed to make it useful.
 
-Use a unique ID, an appropriate heading, descriptive metadata and a quotation or excerpt.
+## 7. Before Session 6 — Exercise 3
 
-Include a list describing the collection and a meaningful link to a relevant digital resource.
+Complete [Exercise 3 — Classifying and Structuring Research Materials]({{ '/assignments/research-classification/' | relative_url }}). Finish any incomplete work from today's activities. Keep private research documentation and public portfolio content separate. Stop your Codespace when finished.
 
-Consider how the classification decisions we discussed earlier could influence the organization of these records.
-
-## 8. Structure, presentation and interpretation
-
-HTML provides the structure of a web document. CSS allows us to determine how that structure is presented.
-
-Consider the difference between the following operations:
-
-- Identifying a passage as a heading.
-    
-- Making a passage appear larger than the surrounding text.
-    
-
-The first establishes a structural relationship. The second establishes a visual property.
-
-Although the results may appear similar to a reader, they are not necessarily equivalent to a computational tool or an assistive technology.
-
-### Stage 5 — Create a stylesheet
-
-Open `style.css` and add the following rules:
-
-```
-body {
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
-  max-width: 50rem;
-  margin: 2rem auto;
-  padding: 0 1rem;
-  color: #222;
-  background: #fff;
-}
-
-.document {
-  border: 1px solid #777;
-  padding: 1rem;
-  margin-bottom: 1rem;
-}
-
-.metadata {
-  color: #555;
-}
-
-#doc-01 {
-  border-left: 4px solid #345b78;
-}
-```
-
-Save the stylesheet and refresh the browser preview.
-
-If you stopped the web server, restart it using the command introduced earlier.
-
-Observe how the appearance of the page changes while its textual contents remain the same.
-
-### Understanding selectors
-
-CSS selectors identify the elements to which particular rules apply.
-
-|Selector|Elements selected|
-|---|---|
-|`article`|All article elements|
-|`.document`|All elements belonging to the document class|
-|`.satire`|All elements belonging to the satire class|
-|`.metadata`|All elements belonging to the metadata class|
-|`#doc-01`|The element with the ID doc-01|
-
-Notice how some of our earlier classification decisions can now be used to select particular elements for presentation.
-
-However, an HTML class is a technical grouping mechanism. Its presence does not establish that the corresponding scholarly classification is valid.
-
-### Stage 6 — Experiment with presentation
-
-Modify the stylesheet to change:
-
-- A property shared by all article elements.
-    
-- A property associated with a particular class.
-    
-- A property associated with one individual document.
-    
-
-Before refreshing the page, predict the effect of each modification.
-
-Temporarily disable the stylesheet by commenting out its link in the HTML document:
-
-```
-<!-- <link rel="stylesheet" href="style.css"> -->
-```
-
-Refresh the page.
-
-What changes? What remains?
-
-Restore the stylesheet link after completing the comparison.
-
-Record your observations in `exercises/03/README.md`.
-
-### Discussion: Design as a scholarly decision
-
-Imagine that we visually emphasize all documents classified as political satire.
-
-What relationships would this make more visible to readers?
-
-What other properties of the collection might receive less attention?
-
-Design decisions can foreground particular interpretations, relationships and comparisons without changing the underlying research materials.
-
-Consider how this applies to digital archives, corpus browsers, scholarly editions and research portfolios.
-
-## 9. Organizing your digital research portfolio
-
-Your digital research portfolio will progressively develop into a scholarly publication.
-
-Its organization should help readers understand your investigation rather than simply display the technologies you have used.
-
-A portfolio organized chronologically might foreground the development of a phenomenon over time.
-
-A portfolio organized thematically might foreground relationships between concepts, cultural practices or representations.
-
-A portfolio organized around research questions might guide readers through different dimensions of an investigation.
-
-### Explore and discuss
-
-Return to a DH project examined in Session 3 or consult the [portfolio examples and design guidance]({{ '/tutorials/web/portfolio-design/' | relative_url }}).
-
-Consider:
-
-- How does the organization of the website guide its readers?
-    
-- What relationships does its navigation make visible?
-    
-- How does it connect research materials to scholarly interpretation?
-    
-- What comparisons are difficult to make?
-    
-- How could an alternative organization change the reader's experience?
-    
-
-Accessible headings, meaningful links, readable contrast and text alternatives for informative images are important components of scholarly communication.
-
-### Apply these principles to your portfolio
-
-Consider the sections that might eventually be necessary to communicate your research.
-
-These could include:
-
-- Research question and disciplinary context.
-    
-- Research materials and methodology.
-    
-- Analytical findings and supporting evidence.
-    
-- Research manifesto.
-    
-- Research bibliography.
-    
-
-Your bibliography will present the scholarly references collected throughout the semester. An annotated bibliography is not required.
-
-Your portfolio does not need to follow a predetermined structure. Its organization should respond to the nature of your investigation and the needs of its readers.
-
-At this stage, you do not need to rebuild your public website or select a final design.
-
-## 10. Before Session 6 — Exercise 3
-
-Complete [Exercise 3 — Classifying and Structuring Research Materials]({{ '/assignments/research-classification/' | relative_url }}).
-
-Apply the principles of classification, metadata and structured representation to your preliminary research corpus.
-
-Reconsider your research proposal and manifesto if these activities reveal methodological questions or limitations that warrant revision.
-
-Record your work through Git, push the intended files to your private research repository and verify the submission on GitHub.
-
-Stop any running preview servers and stop your Codespace when you have finished working.
-
-In Session 6, we will investigate how computational procedures allow us to examine patterns across the research materials we have selected, organized and represented.
+In Session 6, we will investigate computational patterns in the materials we have selected, described and represented.

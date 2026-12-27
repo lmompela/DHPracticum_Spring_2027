@@ -5,8 +5,6 @@ permalink: /assignments/research-workspace/
 ---
 [← Session 3]({{ '/sessions/03-research-design/' | relative_url }})
 
-# Exercise 1 — Research Design and Workspace
-
 **Complete before Session 4.**
 
 This exercise consolidates and continues the work begun during Session 3. Its objective is to establish the foundations of your research project, identify potential materials and situate your investigation within existing digital humanities practices and disciplinary scholarship.
@@ -27,97 +25,28 @@ Consult [Managing your research repository]({{ '/tutorials/git/research-workflow
 
 Your research activities and individual instructor feedback must remain in your private research repository.
 
-## 2. Research documentation
+## 2. Complete your research documentation
 
-Complete or update the following documents in your private research repository.
+Build on the documents developed in [Session 3]({{ '/sessions/03-research-design/' | relative_url }}), rather than starting again.
 
-|File|Expected content|
-|---|---|
-|`README.md`|Brief research profile introducing your disciplinary background, research interests, previous experience with digital humanities and expectations.|
-|`research/resources.md`|Investigation of at least two potential sources of research materials, including sample inspection and feasibility.|
-|`research/proposal.md`|Preliminary research proposal and bibliography.|
-|`research/manifesto.md`|Your existing [Session 2 research manifesto]({{ '/assignments/research-manifesto/'|relative_url }}).|
+| File | Expected result |
+| --- | --- |
+| `README.md` | Brief research profile introducing your disciplinary background, interests and relevant experience. |
+| `research/proposal.md` | Preliminary proposal using the structure introduced in class. |
+| `research/manifesto.md` | Existing personal manifesto from Session 2. |
+| `research/resources.md` (optional) | Additional source investigations, if useful beyond the proposal. |
 
-Use Markdown to organize your documents clearly and consistently. Incorporate headings, paragraphs, lists, links and tables where appropriate.
+### Research materials and feasibility
 
-### Investigating potential research materials
+Complete the source investigation begun in class. Inspect an actual example of your proposed materials where accessible, identify its source, version, format, access and reuse conditions, and explain its suitability and limitations. Record unresolved questions. Investigate additional sources only where this helps your project. Include these observations in your proposal or link to your resource notes; do not duplicate them. Do not upload restricted materials.
 
-Identify at least two potential sources of materials relevant to your research interests.
+### Preliminary research proposal
 
-For each source, document the information relevant to your investigation, including:
-
-- Creator, institution or provider.
-    
-- Description and URL of the resource.
-    
-- Language, period and type of material.
-    
-- Available digital formats.
-    
-- Conditions of access and use.
-    
-- Potential selection biases or limitations.
-    
-- Feasibility of incorporating the materials into your project.
-    
-
-Where possible, inspect an actual sample rather than relying exclusively on the description of the resource.
-
-Consider what the available materials would allow you to investigate and what limitations they might impose on your research question.
-
-Do not upload materials whose use or redistribution is restricted.
-
-## 3. Develop your preliminary research proposal
-
-Continue developing `research/proposal.md`, using the structure introduced during Session 3.
-
-Your proposal should address the following dimensions:
-
-### Topic and disciplinary motivation
-
-Introduce the phenomenon you are already investigating and explain its relevance to your disciplinary interests.
-
-### Research question
-
-Present your existing research question and identify an empirical question that computational methods might help investigate.
-
-### Possible materials
-
-Identify the materials that might allow you to investigate your question. Draw on your exploration of potential research resources.
-
-### Possible methodological approaches
-
-Consider how computational methods might contribute to your investigation.
-
-You are not expected to select or implement a specific computational technique at this stage.
-
-### Potential evidence and limitations
-
-Consider what kinds of observations might help you address your research question.
-
-What could these observations establish? What would require further investigation, contextualization or disciplinary interpretation?
-
-### Portfolio idea
-
-Consider how a digital research portfolio might complement your investigation and communicate its findings.
-
-You do not need to establish its final structure or design yet.
+Develop the existing proposal so that your disciplinary question, empirical question, candidate materials, possible methods, anticipated evidence and portfolio idea form a coherent investigation. You are not expected to select a definitive technique, implement an analysis or finalize your corpus yet.
 
 ### Preliminary bibliography
 
-Using your Zotero research collection, identify publications relevant to your investigation.
-
-Begin with at least one disciplinary publication and one methodological publication or publication describing a relevant digital resource.
-
-Verify their bibliographic information and generate a bibliography using a citation style appropriate to your discipline.
-
-Copy the formatted bibliography into your proposal.
-
-For each reference, briefly explain its potential relevance to your investigation and indicate whether you have already consulted it or intend to examine it.
-
-Consult the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}) for guidance.
-
-Your Zotero collection and research bibliography will continue to develop throughout the semester.
+Complete the bibliography in your proposal using your Zotero collection. Include relevant disciplinary scholarship and at least one relevant methodological publication or scholarly description of a digital resource. Verify the records and use an appropriate citation style. Consult the [Zotero tutorial]({{ '/tutorials/writing/zotero/' | relative_url }}) as needed. No separate annotated bibliography is required.
 
 ## 4. Reconsider your research manifesto
 
@@ -135,20 +64,7 @@ Your private research repository serves as the submission environment for this e
 
 Before submitting, review your documents and verify that they are complete, clearly organized and accessible.
 
-Use the Git workflow introduced during Session 3:
-
-1. Save your documents.
-    
-2. Inspect the state of your repository using `git status`.
-    
-3. Stage the files you intend to include.
-    
-4. Review your staged changes using `git diff --staged`.
-    
-5. Create a commit with a descriptive message.
-    
-6. Push your changes to GitHub.
-    
+Follow the established [research workflow]({{ '/tutorials/git/research-workflow/' | relative_url }}): save, inspect, stage, review, commit and push your intended changes.
 
 Open your private repository on GitHub and verify that the completed documents and their latest versions are accessible.
 

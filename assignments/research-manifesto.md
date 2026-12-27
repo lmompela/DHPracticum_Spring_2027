@@ -5,8 +5,6 @@ permalink: /assignments/research-manifesto/
 ---
 [← Assignments]({{ '/assignments/' | relative_url }})
 
-# Research Manifesto
-
 Our collective manifesto begins in [Session 2]({{ '/sessions/02-ai-humanistic-inquiry/' | relative_url }}).
 
 Throughout the semester, you will develop a personal research manifesto articulating the principles and commitments that guide your approach to computational humanities research.
@@ -34,7 +32,7 @@ Consider the relationship between computational methods, disciplinary knowledge,
 
 Your initial manifesto represents a provisional intellectual position. You are not expected to anticipate all the methodological and theoretical questions that you will encounter throughout the semester.
 
-Record this initial version using Git.
+Record this initial version using Git before Session 3.
 
 ### Writing a manifesto
 
@@ -145,6 +143,8 @@ Where additional explanation is necessary, use the extended commit description t
 Your manifesto should present your current position rather than accumulate successive versions of the same principle. Earlier formulations remain accessible through Git.
 
 At the end of the semester, you will draw on this version history to reconstruct and critically examine the development of your manifesto.
+
+During Session 5 and Exercise 3, publish a provisional public-facing version of your manifesto on your portfolio. Continue developing the private working document and update the public version as appropriate. This intermediate publication is not the final manifesto or the critical commentary.
 
 ## 4. Final deliverable A — Public research manifesto
 

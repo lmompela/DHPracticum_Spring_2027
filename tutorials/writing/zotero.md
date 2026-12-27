@@ -13,11 +13,11 @@ Rather than manually recording bibliographic information for every publication y
 
 Zotero runs on your personal computer, independently of your GitHub Codespace.
 
-## 1. Before class
+## 1. Install Zotero and create a collection
 
 Install Zotero and the Zotero Connector for your web browser from [Zotero downloads](https://www.zotero.org/download/).
 
-Open Zotero and create a collection named `DH Practicum – Research`.
+Open Zotero and create a collection with a descriptive name, such as `DH Practicum – Research`.
 
 ![Creating a Zotero collection]({{ '/public/images/tutorials/session-03/zotero-create-collection.png' | relative_url }})
 
@@ -98,21 +98,9 @@ Under the output options, select **Bibliography** and **Copy to Clipboard**. Con
 
 Your bibliography is now available to paste into another document.
 
-## 5. Add your bibliography to your research proposal
+## 5. Reuse your bibliography
 
-Return to your research Codespace and open:
-
-`research/proposal.md`
-
-Locate the **Preliminary bibliography** section and paste your bibliography into the document.
-
-Check the formatting and adjust it where necessary for Markdown.
-
-Save your document and record the updated version using Git.
-
-As your research develops, continue adding publications to your Zotero collection. You can generate an updated bibliography whenever necessary.
-
-Zotero will serve as your reference management environment throughout the semester, while your research documents will contain the bibliographic references relevant to each stage of your investigation.
+Paste the generated bibliography into the relevant research document. Check its formatting and verify that the selected references and citation style are appropriate. When the underlying records change, regenerate the bibliography as needed. For manuscripts requiring automatic citation updates, consult [Zotero word processor integration](https://www.zotero.org/support/word_processor_integration).
 
 ## Looking ahead
 

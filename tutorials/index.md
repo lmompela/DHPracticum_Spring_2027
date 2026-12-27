@@ -31,6 +31,7 @@ No terminal, Python, Ruby or Jekyll installation is needed for these introductio
 
 - [Bash and research file management]({{ '/tutorials/environment/bash/' | relative_url }}) — Session 4
 - [HTML and CSS for structured research documents]({{ '/tutorials/web/html-css/' | relative_url }}) — Session 5
+- [Building and organizing a multipage website]({{ '/tutorials/web/website-navigation/' | relative_url }}) — Session 5: create pages, connect navigation and share stylesheets
 - [Designing a scholarly digital portfolio]({{ '/tutorials/web/portfolio-design/' | relative_url }}) — Session 5
 - [Python environments and packages]({{ '/tutorials/python/environments/' | relative_url }}) — Session 6
 - [Jupyter notebooks for computational research]({{ '/tutorials/python/jupyter/' | relative_url }}) — Session 6

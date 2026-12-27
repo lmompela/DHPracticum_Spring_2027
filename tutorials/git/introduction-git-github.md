@@ -206,23 +206,6 @@ A useful commit message identifies the purpose of the recorded change.
 
 You do not need to record a commit after every sentence you write. Instead, consider recording changes when you have completed a meaningful modification or reached a recognizable stage of your work.
 
-## Experiment and reflect
-
-Make another meaningful modification to your README and record it with an appropriate commit message.
-
-Exchange repositories with a partner and examine your commit histories together.
-
-Without reading only the current version of the document, try to reconstruct how each research project has developed.
-
-Consider the following questions:
-
-- What can the commit history tell us that the current document alone cannot?
-    
-- Can you distinguish the different stages of the project's development?
-    
-- How might version control contribute to collaboration, methodological transparency and reproducibility?
-    
-
 ## A Word of Caution
 
 Version control is a powerful research practice. Remember that previously committed content may remain accessible in the repository history even after you remove it from the current version. **Never commit passwords, confidential research materials or other information that should not be retained or shared.**
