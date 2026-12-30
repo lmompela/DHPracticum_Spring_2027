@@ -5,38 +5,27 @@ permalink: /assignments/research-manifesto/
 ---
 [← Assignments]({{ '/assignments/' | relative_url }})
 
-Our collective manifesto begins in [Session 2]({{ '/sessions/02-ai-humanistic-inquiry/' | relative_url }}).
+## 1. Purpose and intellectual value
 
-Throughout the semester, you will develop a personal research manifesto articulating the principles and commitments that guide your approach to computational humanities research.
+Throughout the semester, you will develop a personal research manifesto articulating the principles and commitments that guide your approach to computational humanities research. The manifesto concerns computational research broadly, not artificial intelligence alone.
 
-Your manifesto concerns computational research broadly, not artificial intelligence alone. It will develop through your engagement with computational methods, disciplinary scholarship, research experiences and critical reflection.
+Research methods embody decisions about what constitutes evidence, how cultural materials are represented, what can be measured and what requires interpretation. Making these decisions explicit allows you to examine the relationship between your intellectual commitments and your actual research practices. The manifesto is an opportunity to develop a defensible scholarly position, not simply a statement of preferences or a list of rules for using technology.
 
-This assignment will culminate in two complementary deliverables:
+The project culminates in two complementary deliverables: a public research manifesto and a private critical research commentary. This guide describes the project as a whole; session pages and research exercises specify the work expected at particular stages. You are not expected to complete all the requirements below when establishing your initial manifesto.
 
-- A research manifesto published on your personal research website.
-    
-- A critical research commentary submitted separately to the instructor, examining the intellectual development and scholarly foundations of your manifesto.
-    
+## 2. Student learning outcomes
 
-## 1. Establishing your initial manifesto
+By completing this project, you will be able to:
 
-Following our collective discussion in Session 2, create the following document in your private research repository:
+- Articulate and justify principles guiding computational humanities research.
+- Critically evaluate methodological assumptions, evidence, ethical responsibilities and the role of disciplinary expertise.
+- Relate research experiences to relevant scholarly debates and reconsider intellectual commitments in light of both.
+- Use version control to document and reconstruct meaningful intellectual developments.
+- Communicate a coherent scholarly position through a public digital publication and a separate evidence-based academic commentary.
 
-`research/manifesto.md`
+## 3. Writing a research manifesto
 
-Begin by formulating a small number of principles that you consider relevant to your approach to computational humanities research.
-
-You may adopt, adapt or question principles from our collective manifesto, or introduce principles of your own.
-
-Consider the relationship between computational methods, disciplinary knowledge, scholarly evidence, intellectual agency and research responsibility.
-
-Your initial manifesto represents a provisional intellectual position. You are not expected to anticipate all the methodological and theoretical questions that you will encounter throughout the semester.
-
-Record this initial version using Git before Session 3.
-
-### Writing a manifesto
-
-Revisit the manifestos examined in Session 2 and consider their characteristics as a form of intellectual and scholarly communication.
+Consider the [Manifesto for the Digital Humanities](https://oep.hypotheses.org/78) and the [Human-First AI Manifesto](https://www.humanfirstaimanifesto.com/) and consider their characteristics as a form of intellectual and scholarly communication.
 
 A manifesto articulates a vision, establishes commitments and communicates a position. It does not necessarily follow the conventions of a research article or academic essay.
 
@@ -46,7 +35,17 @@ Your own manifesto should develop a coherent and distinctive intellectual positi
 
 You are encouraged to develop your own rhetorical and organizational approach rather than reproduce a predetermined template.
 
-## 2. Developing your manifesto through research
+### Establishing a working document
+
+Maintain your manifesto in `research/manifesto.md` in your private research repository. Begin with a small number of provisional principles expressed in your own words. You may adopt, adapt or question collective principles developed in class or introduce principles of your own.
+
+A useful principle articulates a commitment and makes its significance for research intelligible. For example, a general commitment to methodological transparency might become a commitment to documenting corpus exclusions and their rationale. This is an illustration, not a required principle or writing template.
+
+Your initial position need not anticipate every question you will encounter. Consult the relevant session instructions for the scope of the initial version.
+
+For help editing the document, consult [Markdown]({{ '/tutorials/writing/markdown/' | relative_url }}) and [Git and version control]({{ '/tutorials/git/introduction-git-github/' | relative_url }}).
+
+## 4. Developing your manifesto through research
 
 Your manifesto will develop alongside your individual research project and your engagement with the theoretical and practical dimensions of the course.
 
@@ -55,17 +54,16 @@ Research experiences may lead you to introduce new principles, reconsider existi
 For example, you might:
 
 - Encounter difficulties determining which materials should constitute your corpus.
-    
+
 - Discover that a computational category does not capture an important cultural or linguistic distinction.
-    
+
 - Identify limitations in a computational procedure.
-    
+
 - Obtain results that challenge your initial expectations.
-    
+
 - Reconsider the relationship between methodological transparency and research confidentiality.
-    
+
 - Discover that a theoretical argument has implications for the design of your investigation.
-    
 
 Such experiences provide opportunities to examine the assumptions underlying your research practices.
 
@@ -84,15 +82,14 @@ Course readings may provide useful starting points, but you are also expected to
 Your objective is not simply to identify authors who agree with your principles. Instead, consider how existing scholarship might:
 
 - Provide a theoretical or methodological foundation for a principle.
-    
+
 - Help you articulate a concern that emerged through your research.
-    
+
 - Introduce distinctions or qualifications that you had not previously considered.
-    
+
 - Challenge an assumption or commitment.
-    
+
 - Reveal competing approaches to a methodological or epistemological problem.
-    
 
 By the end of the semester, each principle should be situated in relation to relevant scholarly literature.
 
@@ -104,7 +101,7 @@ The detailed discussion of these relationships will form part of your critical r
 
 Integrate the publications that inform your manifesto into your research bibliography.
 
-## 3. Documenting the development of your manifesto
+## 5. Documenting intellectual development
 
 Your manifesto is a living document.
 
@@ -144,9 +141,37 @@ Your manifesto should present your current position rather than accumulate succe
 
 At the end of the semester, you will draw on this version history to reconstruct and critically examine the development of your manifesto.
 
-During Session 5 and Exercise 3, publish a provisional public-facing version of your manifesto on your portfolio. Continue developing the private working document and update the public version as appropriate. This intermediate publication is not the final manifesto or the critical commentary.
+### Technical references
 
-## 4. Final deliverable A — Public research manifesto
+Consult these tutorials as needed when updating your working document:
+
+- [Git and version control]({{ '/tutorials/git/introduction-git-github/' | relative_url }}): inspect changes and earlier versions.
+- [Markdown]({{ '/tutorials/writing/markdown/' | relative_url }}): edit and organize your text.
+- [Visual Studio Code]({{ '/tutorials/environment/vscode/' | relative_url }}): navigate and edit repository files.
+- [Zotero]({{ '/tutorials/writing/zotero/' | relative_url }}): organize the scholarship informing your principles.
+
+## 6. Integration into your research project
+
+The manifesto develops alongside your investigation rather than as a separate weekly writing exercise. Research exercises provide opportunities to examine whether your commitments are reflected in your methodological choices.
+
+| Research exercise | Relationship to the manifesto |
+|---|---|
+| [Research workspace]({{ '/assignments/research-workspace/' | relative_url }}) | Connect your preliminary principles to your research interests and design. |
+| [Research corpus]({{ '/assignments/research-corpus/' | relative_url }}) | Consider the implications of material selection, access, representation and preparation. |
+| [Research classification]({{ '/assignments/research-classification/' | relative_url }}) | Examine the assumptions underlying categories and publish a provisional public-facing manifesto. |
+| [Research corpus analysis]({{ '/assignments/research-corpus-analysis/' | relative_url }}) | Reconsider commitments in light of analytical procedures, evidence and limitations. |
+
+These relationships illustrate opportunities for reflection; they do not establish additional submissions or mandatory revisions. Follow the individual exercise instructions for specific deliverables. Integrate relevant scholarship into your existing research bibliography rather than maintaining a separate bibliographic workflow.
+
+### From private working document to public manifesto
+
+The private repository contains your evolving working document and its version history. The public portfolio presents a version adapted for readers outside the course. Publish a provisional version as part of the research classification exercise and update it as appropriate as your position develops. Preserve the private working document; do not publish confidential materials, private research notes or the critical commentary.
+
+For technical and editorial guidance, consult [GitHub Pages]({{ '/tutorials/git/github-pages/' | relative_url }}), [Building and organizing a multipage website]({{ '/tutorials/web/website-navigation/' | relative_url }}) and [Designing a scholarly digital portfolio]({{ '/tutorials/web/portfolio-design/' | relative_url }}).
+
+## 7. Final deliverables
+
+### Deliverable A — Public research manifesto
 
 Publish your final research manifesto on your personal research website as part of your digital portfolio.
 
@@ -155,17 +180,16 @@ Your manifesto should constitute a coherent statement of your approach to comput
 Consider the following characteristics:
 
 - A clear intellectual vision.
-    
+
 - Meaningful and explicitly articulated principles.
-    
+
 - Coherence between individual commitments.
-    
+
 - Concise and purposeful language.
-    
+
 - A distinctive authorial voice.
-    
+
 - An appropriate and effective digital presentation.
-    
 
 Draw inspiration from the form and rhetorical strategies of the manifestos examined throughout the course.
 
@@ -175,7 +199,7 @@ Include a bibliography at the end of the manifesto page acknowledging the public
 
 The detailed scholarly discussion supporting your principles belongs in the accompanying critical research commentary.
 
-## 5. Final deliverable B — Critical research commentary
+### Deliverable B — Critical research commentary
 
 Submit a separate academic document examining the intellectual development, scholarly foundations and practical implications of your research manifesto.
 
@@ -183,30 +207,29 @@ This document will be submitted to the instructor and will not form part of your
 
 Your commentary should bring your research experiences into dialogue with existing scholarship and demonstrate how this interaction informed the development of your principles.
 
-### Intellectual development
+#### Intellectual development
 
-Reconstruct the development of your manifesto from its initial formulation in Session 2 to its final published version.
+Reconstruct the development of your manifesto from its initial formulation to its final published version.
 
 Draw on your Git history to identify significant stages in its development.
 
 Consider questions such as:
 
 - What assumptions and expectations informed your initial principles?
-    
+
 - Which principles did you introduce, revise, qualify, reaffirm or abandon?
-    
+
 - What motivated these developments?
-    
+
 - How did your understanding of particular principles evolve?
-    
+
 - Which questions or tensions remain unresolved?
-    
 
 Support your discussion with specific examples of earlier formulations, relevant commits and research decisions.
 
 You are not expected to provide an exhaustive account of every modification. Focus on the intellectual developments that were most consequential.
 
-### Critical engagement with scholarship
+#### Critical engagement with scholarship
 
 Situate the principles of your final manifesto within relevant theoretical, methodological and epistemological debates.
 
@@ -218,7 +241,7 @@ Consider where your position aligns with existing approaches, where it differs a
 
 Each principle in your final manifesto should be addressed, although related principles may be discussed together.
 
-### Research experiences and methodological implications
+#### Research experiences and methodological implications
 
 Examine the relationship between your principles and your actual research practices.
 
@@ -228,7 +251,7 @@ Consider how your engagement with computational methods influenced your understa
 
 You may also discuss situations in which applying a principle proved difficult, competing commitments came into conflict or your research practices did not fully correspond to your initial expectations.
 
-### Organization and scholarly expectations
+#### Organization and scholarly expectations
 
 Your commentary should constitute a coherent academic discussion supported by relevant scholarship, documented research experiences and evidence from your version history.
 
@@ -242,7 +265,7 @@ Include appropriate academic citations and a bibliography.
 
 **Suggested length:** approximately 1,500–2,000 words, excluding bibliographic references and any supporting materials.
 
-## 6. Evaluation
+## 8. Evaluation
 
 The two deliverables will be evaluated according to their respective objectives.
 
@@ -270,4 +293,3 @@ You will not be evaluated according to whether you adopt a particular position, 
 
 The quality of your reasoning, engagement with scholarship and ability to critically examine your research practices are more important than the number of principles or revisions.
 
-[← Back to Session 2]({{ '/sessions/02-ai-humanistic-inquiry/' | relative_url }})

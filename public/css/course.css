@@ -3,6 +3,8 @@
   --forest: #233C35;
   --copper: #B57545;
   --light-copper: #D6A275;
+  --copper-text: #8a4e25;
+  --copper-tint: #fbf4ed;
   --ivory: #F3F1EB;
   --charcoal: #263238;
   --white: #FFFFFF;
@@ -144,6 +146,32 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outlin
 .lesson-activity { border-left-color: var(--accent); }
 .lesson-closing, .lesson-reference { background: var(--soft); }
 .lesson-break { padding: .5rem .75rem; border-block: 1px dashed var(--border); color: var(--muted); font-size: var(--font-small); font-weight: 650; text-align: center; }
+
+.session-extension-reference { margin-top: 1rem; padding-top: .75rem; border-top: 1px solid var(--light-border); }
+.session-extension-reference p { margin: 0; }
+.session-extension-reference a { color: var(--copper-text); font-weight: 700; }
+.session-extension-link { margin: 1rem 0; padding: .65rem .9rem; border-left: 3px solid var(--copper); border-radius: .25rem; background: var(--copper-tint); }
+.session-extension-link p { margin: 0; }
+.session-extension-link p + p { margin-top: .2rem; }
+.session-extension-link p:first-child { color: var(--copper-text); font-size: var(--font-small); }
+.session-extension-link p:first-child strong { color: inherit; }
+.session-extension-link a { color: var(--copper-text); font-weight: 700; }
+.session-extension-page .lesson-hero { background: var(--forest); color: var(--ivory); }
+.session-extension-page .lesson-hero h1 { color: var(--white); }
+.session-extension-page .lesson-kicker { color: var(--light-copper); }
+.lesson-extension-session { margin: .6rem 0 0; color: var(--ivory); font-size: var(--font-lead); line-height: 1.4; }
+.session-extension-page .lesson-back { margin: .75rem 0 0; }
+.session-extension-page .lesson-back a { color: var(--light-copper); }
+.session-extension-page .lesson-back a:focus-visible { outline-color: var(--light-copper); }
+.lesson-extension-intro { margin: 1.15rem 0; padding: .7rem .9rem; border-left: 3px solid var(--copper); border-radius: .25rem; background: var(--copper-tint); }
+.lesson-extension-intro > :last-child { margin-bottom: 0; }
+.session-extension-page .lesson-outline { border-color: var(--copper); }
+.session-extension-page .lesson-outline summary { color: var(--copper-text); }
+.session-extension-page .lesson-outline a { color: var(--copper-text); }
+.lesson-extension-section { border-left-color: var(--copper); }
+.lesson-extension-section .lesson-section-label { color: var(--copper-text); }
+.lesson-extension-return { margin-top: 1.5rem; font-size: var(--font-nav); }
+.lesson-extension-return a { color: var(--copper-text); font-weight: 700; }
 
 .activity { margin: 1.4rem 0; padding: 1.25rem; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: .45rem; background: var(--soft); }
 .activity > h3 { margin: 0 0 1rem; color: var(--ink); font-size: var(--font-h3); line-height: 1.3; }

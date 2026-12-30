@@ -21,6 +21,10 @@ The personal GitHub repository for Spring 2027 is <https://github.com/lmompela/D
 
 The main website pages are `index.md`, `about.md` and `schedule.md`; assignment, tutorial and resource landing pages provide the primary student navigation. Session pages use explicit permalinks and Jekyll's `relative_url` filter for internal links.
 
+Optional session extensions live alongside a main lesson at `sessions/SESSION-DIRECTORY/extensions.md`, with permalink `/sessions/SESSION-DIRECTORY/extensions/`. Add a link directly in the main `index.md` only when an extensions page exists; the layout does not insert navigation automatically. For a link within an optional reference section, use `<div class="session-extension-reference" markdown="1">` with a Markdown link such as `[Explore further]({{ '/sessions/SESSION-DIRECTORY/extensions/' | relative_url }}) · Optional`. The extension front matter uses `layout: session-extension`, `title`, `permalink`, `session_url`, `session_title` and `section_level` (2 for `##` extension headings, 3 for `###`); give each extension heading a stable explicit ID such as `{#further-example}`. The layout provides the introduction styling, table of contents and return links; use the standard activity components for investigations. In the main lesson, authors can also invite readers at natural transitions with an `<aside class="session-extension-link" markdown="1">` containing `**Explore further · Optional**`, a linked extension title and a short description. Use `relative_url` for the extension URL and append its heading ID (for example, `#further-example`). Keep required classroom or assignment instructions in the main lesson, not in the extensions.
+
+After `jekyll build`, run `python -m unittest discover -s test -p session_extensions_test.py` to check generated session links, navigation and activity markup.
+
 
 The minimal Jekyll website starter is in `templates/minimal-jekyll/`. It has no theme or plugin dependency; see its README before adapting it.
 

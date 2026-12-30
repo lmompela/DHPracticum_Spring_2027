@@ -74,7 +74,7 @@ The work combines biography, historical narrative, political commentary and refl
 
 In Chapter 30, Tacitus presents a speech attributed to Calgacus, a Caledonian leader resisting Roman conquest. Through this speech, the reader encounters a criticism of Roman imperial expansion and the language used to legitimize it.
 
-The chapter concludes with the following passage:
+The speech includes the following passage:
 
 > Auferre trucidare rapere falsis nominibus imperium, atque ubi solitudinem faciunt, pacem appellant.
 
@@ -122,220 +122,37 @@ This resource presents an English translation published in 1877. Locate Chapter 
 
 <div class="activity-task" markdown="1">
 
-#### Part 1 — Investigating the resources
+#### Compare the three representations
 
-Explore each website as a potential researcher.
+Locate Chapter 30 in each resource. Use the following comparison as a starting point rather than completing a separate worksheet.
 
-For each resource, consider:
+| Dimension | Harvard Library | Dickinson College | Modern Translation Project |
+| --- | --- | --- | --- |
+| Representation | Manuscript facsimile | Edited Latin text | English translation |
+| Principal affordance | Inspect handwriting and page layout | Read Latin with scholarly notes and vocabulary | Read the argument in English |
+| Limitation | Requires manuscript-reading expertise | Does not reproduce every material feature of the manuscript | Mediates Latin wording through translation |
 
-- What materials and accompanying information are available?
-- How have these materials been organized and presented?
-- What operations can you perform through the interface?
-- Who appears to be the intended audience?
-- What kinds of expertise would you need to use the resource effectively?
-- What research activities does the resource facilitate?
-- What information would you need to obtain elsewhere?
-
-Pay particular attention to the relationship between the materials available and the decisions made concerning their presentation.
-
-</div>
-
-<div class="activity-record" markdown="1">
-
-Record your observations.
-
-|Dimension|Harvard Library|Dickinson College|Modern Translation Project|
-|---|---|---|---|
-|Representation of the work||||
-|Accompanying information||||
-|Organization and navigation||||
-|Available research operations||||
-|Potential users||||
-|Research possibilities||||
-|Limitations||||
-
-</div>
-
-<div class="activity-task" markdown="1">
-
-#### Part 2 — Comparing representations
-
-Locate Chapter 30 in the three resources.
-
-Compare how the same historical work is represented.
-
-- Which characteristics of the manuscript remain visible in its digitized representation?
-- Which characteristics become less visible or disappear in the edited Latin text?
-- What information has been added by the editors of the Latin edition?
-- What becomes accessible through the English translation?
-- Which linguistic or historical characteristics would be difficult to investigate using only the translation?
-
-Consider whether these resources provide interchangeable representations of the work or complementary research materials.
-
-</div>
-
-<div class="activity-discussion" markdown="1">
-
-#### Part 3 — From digital resources to research questions
-
-Consider the following potential investigations.
-
-|Disciplinary perspective|Possible research question|
-|---|---|
-|Manuscript studies|What can corrections, handwriting and page organization reveal about the transmission of the work?|
-|Linguistics|How does Tacitus contrast expressions of destruction with political concepts such as empire and peace?|
-|Literary studies|Which rhetorical strategies characterize the speech attributed to Calgacus?|
-|History|How does the speech contribute to our understanding of Roman representations of imperial conquest?|
-|Translation studies|How have translators rendered the political and rhetorical dimensions of the Latin passage?|
-|Cultural studies|How might this passage contribute to an investigation of the relationship between political language and imperial power?|
-
-For each investigation:
-
-1. Which resource or combination of resources would you consult?
-2. What information would you need to extract?
-3. How would you proceed in order to answer the research question?
-4. Which aspects of the investigation are facilitated by the availability of digital resources?
-5. What additional materials or expertise would be necessary?
-
-Would these investigations have been possible before the digitization of the materials? What has digitization changed in terms of access, feasibility, analytical procedures and potential scale?
+Identify one feature of each interface that supports or qualifies this comparison. Are the three resources interchangeable? Which would you use to investigate the rhetoric of imperial power, and why?
 
 </div>
 
 </section>
+
+The same work can support different investigations depending on its representation. But choosing a resource is only the beginning: we must also determine what to do with it.
+
+<div class="session-extension-reference" markdown="1">
+
+[Explore further]({{ '/sessions/01-introduction/extensions/' | relative_url }}#further-representations) · Optional — Comparing digital representations.
+
+</div>
 
 ## 3. From research questions to analytical procedures
 
-Language occupies a particularly important position in humanities research.
+Language can be the object of an investigation, as in linguistics, or a medium through which historians, literary scholars and cultural studies researchers investigate other phenomena. In either case, we need to identify and interpret evidence.
 
-For linguists, language may constitute the principal object of investigation. For historians, literary scholars, philosophers and cultural studies researchers, language may also constitute a medium through which other phenomena are investigated.
+Return to the passage from Tacitus. Suppose we want to investigate how political language legitimizes imperial conquest. We might begin by identifying expressions associated with destruction, empire and peace, examining their relationships in the passage and comparing their use elsewhere in the work. The Latin edition and English translation support different aspects of this inquiry.
 
-In both cases, researchers need to identify, examine and interpret textual evidence.
-
-### Introducing the document: Edward Said's "Reflections on Exile"
-
-Edward W. Said (1935–2003) was a literary critic and intellectual whose work examined the relationships between culture, political power, representation and identity.
-
-In his essay "Reflections on Exile," originally published in _Granta_ in 1984, Said investigates the experience of exile and its relationship to belonging, national identity, cultural production and intellectual life.
-
-The essay considers both the experiences of individuals separated from their places of belonging and the broader historical and political circumstances that produce displacement.
-
-It also examines the tensions between the suffering associated with exile and its representation as a potentially productive intellectual or cultural experience.
-
-The essay is available online in its entirety:
-
-[Edward W. Said — "Reflections on Exile," _Granta_, 13 (1984)](https://granta.com/reflections-on-exile/)
-
-<section class="activity" markdown="1">
-
-### Guided investigation: Finding evidence for a scholarly claim
-
-<div class="activity-materials" markdown="1">
-
-Imagine that you are conducting a study of representations of displacement and belonging in Said's work.
-
-Your research question is:
-
-**How does Edward Said conceptualize the experience of displacement in "Reflections on Exile"?**
-
-Consider the following preliminary interpretations of the essay:
-
-1. Said presents exile as an experience involving more than geographical separation from one's place of origin.
-2. Said distinguishes different experiences of displacement according to their social and political circumstances.
-3. Said establishes a relationship between exile, collective identity and nationalism.
-4. Said questions representations of exile that emphasize its intellectual or cultural benefits while overlooking its human consequences.
-
-These are interpretations to be investigated rather than conclusions to be accepted without examination.
-
-</div>
-
-<div class="activity-stage" markdown="1">
-
-#### Part 1 — Developing an investigative approach
-
-Working individually or in small groups, select one of the proposed interpretations.
-
-Before beginning your investigation, discuss:
-
-- What would constitute convincing textual evidence for this interpretation?
-- What information would you need to identify within the essay?
-- How could you locate that information?
-- Which features of the digital resource might facilitate your investigation?
-
-Develop an approach using the available text and ordinary reading and navigation tools.
-
-For this activity, do not use generative AI or automated text-analysis software.
-
-</div>
-
-<div class="activity-stage" markdown="1">
-
-#### Part 2 — Investigating the text
-
-Apply your proposed approach to the essay.
-
-Identify two or three passages that support, qualify or potentially challenge the interpretation you have selected.
-
-For each passage, examine its surrounding context and explain its relevance to the investigation.
-
-Pay attention to whether the passage expresses Said's own position, presents another author's argument or describes a particular historical or literary example.
-
-You may revise your approach as you discover additional information.
-
-</div>
-
-<div class="activity-record" markdown="1">
-
-Record your investigation.
-
-|Element|Your observations|
-|---|---|
-|Interpretation investigated||
-|Initial investigative approach||
-|Search terms or reading strategies used||
-|Relevant textual evidence and location||
-|Explanation of its relevance||
-|Difficulties encountered||
-|Revised approach, if necessary||
-|Preliminary conclusion||
-
-</div>
-
-<div class="activity-discussion" markdown="1">
-
-#### Part 3 — Comparing investigative approaches
-
-Present your findings and explain how you obtained them.
-
-Compare the approaches adopted by different groups.
-
-- Did everyone begin by reading the essay in the same way?
-- Which groups relied on keyword searches? Which relied primarily on close reading?
-- Did searching for particular words help identify relevant passages?
-- Did you encounter relevant evidence that would have been difficult to anticipate through a keyword search?
-- How did the surrounding context influence your interpretation?
-- Did any group reconsider its initial interpretation after examining the evidence?
-
-Consider how the availability of a searchable digital text facilitated your investigation.
-
-Now imagine conducting the same investigation across twenty essays by Said, or across several hundred works by different authors.
-
-Which aspects of your approach could be repeated systematically? Which would become particularly time-consuming? Which would continue to require disciplinary expertise?
-
-</div>
-
-</section>
-
-### From manual investigation to computational methods
-
-The investigation we have just conducted involves several distinct operations.
-
-We have formulated a research question, identified potentially relevant linguistic expressions, located passages, examined their contexts, compared observations and developed interpretations.
-
-Some of these operations can be performed systematically and potentially automated.
-
-Others depend more directly on our understanding of the materials, the historical circumstances in which they were produced and the intellectual questions guiding our investigation.
-
-Computational approaches provide ways of facilitating many of the operations involved in textual research.
+How would we extend this investigation across many Roman historical works? Searching for *pax* alone, for example, would not retrieve every inflected form or every expression associated with peace. Nor would finding an occurrence establish its rhetorical function. We need to distinguish the operations that locate evidence from the interpretation of that evidence.
 
 |Research operation|Associated computational method|
 |---|---|
@@ -353,7 +170,7 @@ We will progressively investigate their principles, applications and limitations
 
 ### Related fields of inquiry
 
-The research operations we have encountered are situated at the intersection of several fields.
+These research operations are situated at the intersection of several fields.
 
 |Field|Primary orientation|
 |---|---|
@@ -367,112 +184,31 @@ These fields overlap, and their boundaries are not absolute.
 
 The computational methods developed within linguistics and computer science can support research across the humanities. Conversely, humanistic research raises questions concerning meaning, context, interpretation and representation that inform the development and evaluation of computational methods.
 
+We will return to the relationship between textual evidence and interpretation in Session 2 through Edward Said’s work.
+
+<div class="session-extension-reference" markdown="1">
+
+[Explore further]({{ '/sessions/01-introduction/extensions/' | relative_url }}#further-said) · Optional — From textual evidence to computational inquiry: Edward Said.
+
+</div>
+
 ## 4. From manual investigation to computational analysis
 
-The difficulties we encountered while investigating Said's essay are not specific to contemporary digital research.
-
-Humanities scholars have long developed methods and resources that facilitate the systematic investigation of texts: dictionaries, indexes, concordances, bibliographies, critical editions and organized collections of documents.
-
-The development of computers created new possibilities for extending these established scholarly practices.
-
-Two pioneering projects illustrate how different research objectives contributed to the development of computer-assisted textual research.
+The problem of extending textual inquiry beyond individual passages predates computers. Dictionaries, indexes, concordances and critical editions already supported systematic scholarly investigation. Two pioneering projects show how computing extended these practices from different disciplinary starting points.
 
 ### 4.1. Roberto Busa and the _Index Thomisticus_
 
-In the 1940s, the Italian Jesuit scholar Roberto Busa began investigating the philosophical terminology of Thomas Aquinas.
+In the 1940s, Roberto Busa sought to investigate philosophical terminology in the writings of Thomas Aquinas, including the contribution of grammatical words. A concordance — an organized presentation of occurrences of words or expressions in context — would allow him to examine patterns across a large body of texts.
 
-Busa was interested in understanding how Aquinas expressed particular philosophical concepts through language. This required more than locating passages in which those concepts were explicitly discussed.
+His collaboration with IBM began in 1949. The resulting project encompassed approximately eleven million words from Aquinas and associated Latin texts. It depended on philological expertise, textual encoding, linguistic classification, computational procedures and extensive human verification.
 
-It also required examining the ways individual words were used across Aquinas's writings, including grammatical words that might ordinarily receive little attention in a philosophical investigation.
-
-Busa therefore envisioned a comprehensive concordance that would allow scholars to locate and examine words in their respective textual contexts.
-
-A concordance is an organized presentation of occurrences of a word or expression together with information about where and how it appears in a text or collection of texts.
-
-Constructing such a resource manually for millions of words presented an enormous practical challenge.
-
-In 1949, Busa began collaborating with IBM to investigate how computing machinery could facilitate this work.
-
-The resulting _Index Thomisticus_ eventually encompassed approximately eleven million words from the works of Thomas Aquinas and associated Latin texts.
-
-The project required several forms of expertise:
-
-- Philosophical and philological knowledge.
-- Preparation and encoding of textual materials.
-- Identification and classification of linguistic forms.
-- Development of computational procedures.
-- Human verification and correction of linguistic information.
-- Organization and presentation of the resulting research resource.
-
-Computing machinery facilitated the processing of the texts, but the project also depended extensively on human labor and scholarly expertise.
-
-The _Index Thomisticus_ is widely regarded as a pioneering project in humanities computing, digital humanities and computational linguistics.
-
-#### Explore the resource
-
-The project remains accessible through contemporary digital interfaces.
-
-- [_Index Thomisticus_ — Corpus Thomisticum](https://www.corpusthomisticum.org/it/)
-- [_Index Thomisticus Treebank_ — Università Cattolica del Sacro Cuore](https://centridiricerca.unicatt.it/circse/en/progetti/index-thomisticus-treebank.html)
-- Roberto Busa (1980), [The Annals of Humanities Computing: The Index Thomisticus](https://www.alice.id.tue.nl/references/busa-1980.pdf).
-
-Open the _Index Thomisticus_ search interface.
-
-Examine the different search options and the information available through concordances, terms and works.
-
-Try searching for the Latin word _veritas_ (truth).
-
-What information becomes accessible through this resource? How does its organization facilitate investigations that would otherwise require reading and searching numerous individual works?
-
-Compare the interface with the digital resources for Tacitus and Said that we examined earlier.
+[Corpus Thomisticum](https://www.corpusthomisticum.org/it/) · [Index Thomisticus Treebank](https://centridiricerca.unicatt.it/circse/en/progetti/index-thomisticus-treebank.html)
 
 ### 4.2. The Brown Corpus and empirical language research
 
-During the early 1960s, linguists W. Nelson Francis and Henry Kučera developed a pioneering machine-readable corpus at Brown University.
+In the early 1960s, W. Nelson Francis and Henry Kučera approached computational textual research from a different direction. Released in 1964, the Brown Corpus contains approximately one million words in 500 samples of American English writing published in 1961. Its systematic selection across genres enabled empirical comparisons of linguistic usage. Subsequent grammatical annotation extended its analytical possibilities.
 
-Their objective differed from Busa's.
-
-Rather than constructing a resource centered on the writings of a particular author, they sought to assemble a systematically selected collection of texts that could support empirical investigations of contemporary written American English.
-
-The resulting Brown Corpus was released in 1964.
-
-It contains approximately one million words distributed across 500 samples of texts published in 1961.
-
-The samples were selected from different categories of writing, including journalism, general prose, academic writing and fiction.
-
-This organization was central to the research objectives of the project.
-
-A collection consisting exclusively of novels would provide a different representation of written English from one incorporating journalism, scientific writing and other genres.
-
-The researchers therefore needed to establish explicit criteria concerning which materials to include and how to organize them.
-
-The Brown Corpus made it possible to investigate linguistic questions systematically across a shared body of textual data.
-
-Researchers could examine:
-
-- The relative frequency of words and grammatical structures.
-- Differences in language use across genres.
-- Recurring linguistic patterns.
-- Statistical properties of written language.
-
-Its subsequent grammatical annotation also supported investigations that extended beyond the identification of individual words.
-
-The Brown Corpus became an influential model for the development of later linguistic corpora, including collections designed to investigate other varieties of English and changes in language use over time.
-
-#### Explore the documentation
-
-Consult the original [Brown Corpus Manual](https://listings.lib.msu.edu/public-corpora/cd421/manuals/brown/INDEX.HTM).
-
-Examine its description of the corpus contents, text categories and available versions.
-
-Consider:
-
-- Why did the researchers establish criteria for selecting their texts?
-- Why did they distinguish different categories of writing?
-- What kinds of linguistic investigations would this collection support?
-- Which varieties or uses of English would it not adequately represent?
-
-How does this approach differ from Busa's investigation of the writings of Thomas Aquinas?
+[Original Brown Corpus Manual](https://listings.lib.msu.edu/public-corpora/cd421/manuals/brown/INDEX.HTM)
 
 ### 4.3. Two complementary research traditions
 
@@ -510,44 +246,20 @@ In "The Future of Computational Linguistics: On Beyond Alchemy," Kenneth Church 
 
 Return to the abstract, introduction and Section 1.1 of [Church and Liberman (2021)](https://doi.org/10.3389/frai.2021.625341).
 
-**Comprehension**
+- Why do the authors question the alternation between competing approaches, and what does _Better Together_ propose?
+- How do Busa and the Brown Corpus illustrate complementary relationships between humanistic questions, linguistic knowledge and computational methods?
 
-- What intellectual shifts do the authors identify in the development of computational linguistics?
-- Why do they question the repeated alternation between competing approaches?
-- What does their proposal of _Better Together_ suggest about the relationship between different research traditions?
+Return to Tacitus: a concordance might retrieve occurrences of expressions associated with peace, but interpreting their rhetorical function requires contextual and disciplinary knowledge. Computational linguistics and DH share an interest in language as both a structured phenomenon and a medium of cultural and social life. Their objectives differ, but their methods and questions can inform one another.
 
-**Critical reflection**
+<div class="session-extension-reference" markdown="1">
 
-Return to our investigation of Said's essay.
+[Explore further]({{ '/sessions/01-introduction/extensions/' | relative_url }}#further-history) · Optional — Two research traditions.
 
-- Which operations could have been performed more efficiently using a concordance or another computational text-analysis tool?
-- What did you discover through manual reading that might have been difficult to identify through an automated search?
-- Which aspects of the investigation required an understanding of Said's argument rather than simply the identification of linguistic expressions?
-- Would access to a more sophisticated computational tool necessarily have improved your investigation?
-
-Consider whether manual and computational approaches should be understood as competing or complementary research practices.
-
-How might we combine their respective strengths?
-
-In our next session, we will extend this discussion to contemporary artificial intelligence and examine how these questions apply to technologies capable not only of processing texts but also of generating analyses and interpretations.
+</div>
 
 ## 5. Computational methods and methodological decisions
 
-Our investigations of Tacitus and Said have introduced two complementary dimensions of computational humanities research.
-
-In the first investigation, we examined how the representation and organization of cultural materials influence the research activities that can be conducted with them.
-
-In the second, we examined how a research question can be translated into a series of investigative operations and how these operations might be facilitated by computational methods.
-
-Both investigations required us to make decisions.
-
-When examining Tacitus, we needed to determine which representations of the work were relevant to particular research questions and what information could be obtained from each resource.
-
-When examining Said, we needed to determine how to identify relevant textual evidence, how to evaluate its relevance and how to incorporate it into a scholarly interpretation.
-
-The availability of digital resources and computational tools does not eliminate the need to make these decisions.
-
-On the contrary, it introduces additional possibilities that researchers must evaluate in relation to their research objectives.
+Our comparison of digital representations, our proposed investigation of Tacitus and the two historical projects illustrate a common principle: computational research depends on decisions about what to represent, what to investigate and how to interpret the resulting evidence.
 
 ### Extending the problem beyond textual analysis
 
@@ -575,30 +287,11 @@ As we examine our materials, experiment with different approaches and evaluate o
 
 ## 6. Research as an evolving, inspectable process
 
-Research is rarely a linear process.
+Imagine developing our investigation of Tacitus throughout the semester. We might initially work with the English translation, then discover that our question requires the Latin text. We might broaden the search from a single expression to related forms, or restrict the collection to comparable historical works. Each decision changes the investigation and potentially its findings.
 
-We begin with preliminary interests, questions and assumptions. As we engage with existing scholarship, discover new materials and experiment with different methods, our investigation develops.
+How could another researcher reconstruct these decisions? How could we recover an earlier research question, compare two versions of an analytical procedure or collaborate without losing track of changes?
 
-Consider our investigation of Said's essay.
-
-We began with preliminary interpretations and developed approaches for identifying relevant textual evidence. As we examined the text, we may have discovered additional passages, reconsidered our search strategies, identified limitations in our initial approach or revised the interpretation we sought to substantiate.
-
-Similarly, our examination of the digital resources for Tacitus demonstrated that the discovery of a new representation or scholarly resource can open possibilities that were not initially apparent.
-
-Such adjustments are a normal part of research. We may revise a research question, expand or restrict a corpus, reconsider a classification, modify an analytical procedure or reinterpret an earlier observation.
-
-However, these modifications also raise important questions:
-
-- How can we reconstruct the different stages of an investigation?
-- How can we identify the methodological decisions that produced a particular result?
-- How can we recover an earlier version of a document or analytical procedure?
-- How can several researchers contribute to the same project without losing track of its development?
-
-**Version control** provides a way of documenting and managing this evolving research process.
-
-We can record meaningful stages of our work, inspect the differences between them and consult earlier versions when necessary.
-
-Version control does not automatically make our research decisions valid. It does, however, provide a means of making the development of our research more inspectable.
+**Version control** allows us to record meaningful stages of our work, inspect differences and consult earlier versions. It does not establish the validity of a research decision, but makes its development more inspectable.
 
 Throughout this semester, we will use three related technologies:
 
@@ -609,6 +302,10 @@ Throughout this semester, we will use three related technologies:
 |GitHub Pages|Publishes websites from repository files.|
 
 We will use these technologies both to develop our individual research projects and to communicate their outcomes.
+
+We will now put this principle into practice. Rather than beginning with programming, we will establish a research workspace, record an initial description of our interests and inspect how that description evolves. We will then publish a separate webpage to understand the distinction between documenting research and communicating it.
+
+## Break
 
 ## 7. Establishing our digital research spaces
 
@@ -634,7 +331,7 @@ You will create your individual private research repository using the following 
 
 `LASTNAME-dh-practicum-spring-2027`
 
-Begin documenting your preliminary research interests in your README. At this stage, these interests do not need to constitute a fully developed research project.
+Invite the instructor as a collaborator following the repository tutorial. Begin documenting your preliminary research interests in your README. At this stage, these interests do not need to constitute a fully developed research project.
 
 ### Activity 2: Understanding version control
 
@@ -672,3 +369,9 @@ Only include information that is appropriate for public dissemination.
 - McEnery, T., & Hardie, A. (2012). *Corpus Linguistics: Method, Theory and Practice*. Cambridge University Press.
 - Jurafsky, D., & Martin, J. H. [Speech and Language Processing](https://web.stanford.edu/~jurafsky/slp3/). Online manuscript.
 - [The Programming Historian](https://programminghistorian.org/).
+
+<div class="session-extension-reference" markdown="1">
+
+[Explore further]({{ '/sessions/01-introduction/extensions/' | relative_url }}) · Optional — Session 1 extensions.
+
+</div>

@@ -14,7 +14,7 @@ section_level: 2
 - Revisit Church, K., & Liberman, M. (2021). [The Future of Computational Linguistics: On Beyond Alchemy](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2021.625341/full), particularly Sections 1.1 and 1.3.
 - Bring one example of AI use in your discipline and one concern about its reliability or implications.
 
-Reference tutorials (consult as needed): [Git and version control]({{ '/tutorials/git/introduction-git-github/' | relative_url }}), [Collaborative writing on GitHub]({{ '/tutorials/git/collaborative-writing/' | relative_url }}). Our [personal research manifesto assignment]({{ '/assignments/research-manifesto/' | relative_url }}) begins today and continues throughout the semester.
+Reference tutorials (consult as needed): [Git and version control]({{ '/tutorials/git/introduction-git-github/' | relative_url }}), [Collaborative writing on GitHub]({{ '/tutorials/git/collaborative-writing/' | relative_url }}).
 
 ## 1. Comparing visions of technological development
 
@@ -57,7 +57,7 @@ Distinguish **technical performance** (whether an operation produces a result), 
 
 ## 3. From AI-generated interpretations to AI-assisted inquiry
 
-In Session 1, we investigated Edward Said's essay through reading, searching and examining textual evidence. We will now explore how generative AI might contribute to a related investigation, and how our own methodological decisions influence its contribution.
+In Session 1, we examined how reading, searching and contextual interpretation contribute to textual inquiry. Today we apply these practices to Edward Said's essay. We will now explore how generative AI might contribute to a related investigation, and how our own methodological decisions influence its contribution.
 
 <section class="activity" aria-labelledby="activity-authenticity-and-interpretation" markdown="1">
 
@@ -67,10 +67,10 @@ In Session 1, we investigated Edward Said's essay through reading, searching and
 
 #### Research materials
 
-- Edward W. Said, ["Reflections on Exile"](https://granta.com/Reflections-on-Exile/), *Granta*, 13 (1984). Return to the essay we investigated in Session 1, particularly its opening discussion of exile.
+- Edward W. Said, ["Reflections on Exile"](https://granta.com/Reflections-on-Exile/), *Granta*, 13 (1984). Read its opening discussion of exile.
 - Rob Nixon, [*Slow Violence and the Environmentalism of the Poor*](https://cpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/0/196/files/2015/10/Nixon_Slow-Violence_intro.compressed.pdf) (Harvard University Press, 2011), introduction, printed pp. 18–19. Nixon examines forms of environmental destruction whose effects accumulate over time. In these pages, he considers how communities can experience displacement without physically relocating.
 
-Use the linked sources or library copies to verify evidence. Share only links and materials you are permitted to submit to an external AI service. If the system cannot access a source, record that limitation rather than assuming it has read the text.
+Use the linked sources or library copies to verify evidence.
 
 </div>
 
@@ -149,7 +149,7 @@ Use a new conversation with the same model where possible, so that the earlier r
 
 #### Step 5 — Independently investigating the suggestions
 
-Return to the original texts. Use the proposed search terms and the manual reading strategies practiced in Session 1. Locate candidate passages, examine their context and assess their relevance to your interpretation. Identify at least one useful suggestion and any unsupported, irrelevant or unverifiable suggestion you encounter. If none is useful, explain why.
+Return to the original texts. Use the proposed search terms and the reading and search strategies discussed in Session 1. Locate candidate passages, examine their context and assess their relevance to your interpretation. Identify at least one useful suggestion and any unsupported, irrelevant or unverifiable suggestion you encounter. If none is useful, explain why.
 
 | AI suggestion | Evidence located in the source | Evaluation | Implication for our interpretation |
 |---|---|---|---|
@@ -262,78 +262,11 @@ However, transparency does not necessarily require unrestricted openness. Copyri
 
 Having access to research materials does not necessarily mean that we have permission to process them through an external AI system.
 
-### Group investigation: Evaluating research practices
+<div class="session-extension-reference" markdown="1">
 
-Each group will investigate one of the following hypothetical research situations.
+[Explore further: Evaluating AI-assisted research practices]({{ '/sessions/02-ai-humanistic-inquiry/extensions/' | relative_url }}#further-research-practices) · Optional — Apply these considerations to five hypothetical disciplinary research situations.
 
-#### A — Literary analysis
-
-A researcher investigating representations of gender in twentieth-century novels asks an AI system to identify recurring themes and provide supporting quotations.
-
-The system produces a detailed thematic analysis, organized around several recurring patterns, with quotations attributed to different novels.
-
-The researcher intends to incorporate this analysis into an article.
-
-#### B — Digital archives
-
-A historian is constructing a database from a collection of digitized nineteenth-century letters.
-
-To accelerate the process, the historian uses AI to extract personal names, geographical locations and dates, and to organize the information into a structured dataset.
-
-The resulting database will be used to investigate correspondence networks and geographical mobility.
-
-#### C — Computational analysis
-
-A student wants to compare the vocabulary used by several authors.
-
-An AI system generates a Python script that processes the novels and produces a table of word frequencies for each author.
-
-The script executes successfully, and the student intends to use the results to support a comparative literary analysis.
-
-#### D — Cultural representation
-
-A researcher investigating cultural identity asks an AI system to classify passages from a collection of cultural narratives according to three categories: identity, belonging and resistance.
-
-The resulting classifications will be used to compare the prevalence of these concepts across different communities.
-
-#### E — Interview-based research
-
-A researcher has conducted interviews with members of several communities as part of an investigation into cultural and linguistic identity.
-
-The researcher considers using an external AI service to transcribe, summarize and identify recurring themes in the interviews.
-
-The resulting analysis will contribute to a scholarly publication.
-
-Discuss this hypothetical situation without uploading any actual interview materials.
-
-#### Your task
-
-Evaluate the proposed research practice from the perspective of the researcher.
-
-Prepare a short report addressing the following dimensions:
-
-|Dimension|Questions to investigate|
-|---|---|
-|Research objective|What is the researcher trying to investigate?|
-|Contribution|What does AI potentially contribute to the investigation?|
-|Assumptions|What assumptions underlie the proposed procedure?|
-|Limitations and risks|What could compromise the validity, integrity or ethical conduct of the research?|
-|Evaluation|What would you need to investigate, verify or establish?|
-|Recommendation|Under what conditions, if any, would you adopt this approach?|
-
-Draw on our readings, previous discussions and guided experiment to justify your recommendations.
-
-Conclude by identifying one research principle that could also be relevant to other investigations.
-
-#### Collective discussion
-
-Compare the recommendations proposed by the different groups.
-
-Which concerns recur across several research situations? Which are specific to particular materials, methods or disciplinary traditions?
-
-Are these concerns specific to artificial intelligence, or do they also arise when researchers use other computational methods?
-
-Can legitimate research objectives or principles come into conflict with one another?
+</div>
 
 ## 5. From critical evaluation to collective research principles
 
@@ -341,15 +274,13 @@ Throughout this session, we have examined different ways in which artificial int
 
 We have also encountered questions concerning methodological validity, representation, interpretation, intellectual agency, responsibility and the conditions under which research materials can be used.
 
-Rather than establish a predetermined set of rules governing the use of AI, we will formulate a set of principles grounded in the research situations we have investigated.
+Rather than establish a predetermined set of rules governing the use of AI, we will formulate a set of principles grounded in the readings, experiment and discussions of this session.
 
 Our objective is to develop a collective manifesto for computational humanities research.
 
 ### Activity: Developing our collective research manifesto
 
-Return to the recommendations formulated during the group investigation.
-
-Consider how these recommendations could be transformed into principles applicable beyond the specific research situations we examined.
+Return to our readings, the guided experiment with Said and Nixon, and our discussion of classification, intellectual agency and research responsibility. Identify a concern that emerged and consider how it could be transformed into a principle applicable beyond that particular situation.
 
 For example:
 
@@ -419,14 +350,24 @@ Our individual research manifestos will provide an opportunity to explore how th
 
 ## 6. From collective principles to individual research
 
-Return to your preliminary research interests from Session 1. Which principle would matter most for your investigation? What might AI help you accomplish? What evidence and disciplinary expertise would still be necessary?
+Our collective manifesto provides a starting point for developing your own position on computational humanities research.
 
-Begin your [personal research manifesto]({{ '/assignments/research-manifesto/' | relative_url }}). It is provisional: you may adapt or question the collective principles. We will revisit it when our research experiences provide reasons to do so.
+In your private research repository, create `research/manifesto.md`. Write one or two provisional principles relevant to your research interests, in your own words. You may adopt, adapt or question a collective principle. Briefly explain why each matters to your research. Commit this initial version using Git.
+
+**For today, this is all that is expected.** No additional bibliographic research, public webpage or critical commentary is required at this stage.
+
+We will revisit this document throughout the semester. The [personal research manifesto assignment]({{ '/assignments/research-manifesto/' | relative_url }}) describes the longer-term project and final deliverables; you do not need to read the full guidelines today.
 
 ## Before Session 3
 
-- Complete the initial personal manifesto in `research/manifesto.md` in your private research repository (or retain a local draft if access is pending). Record a descriptive commit when possible.
+- If not completed in class, finish the one or two preliminary principles in `research/manifesto.md` and commit the initial version before Session 3 (or retain a local draft if access is pending).
 - Bring your preliminary research interest and one possible source of research materials. Consider which methodological principle might affect your selection.
 - Consult the preparation for [Session 3 — Designing Humanities Research in a Computational Environment]({{ '/sessions/03-research-design/' | relative_url }}).
 
 Next we move from principles of responsible inquiry to designing an actual investigation: what question can we ask, what materials can support it, and what methods would make it empirically investigable?
+
+<div class="session-extension-reference" markdown="1">
+
+[Explore further]({{ '/sessions/02-ai-humanistic-inquiry/extensions/' | relative_url }}) · Optional — Session 2 extensions.
+
+</div>

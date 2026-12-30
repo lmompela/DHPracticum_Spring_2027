@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   {% include head.html %}
-  <body class="site-page{% if page.url == '/' %} home-page{% endif %}{% if page.url == '/schedule/' %} schedule-page{% endif %}{% if page.layout == 'session' %} session-page{% endif %}">
+  <body class="site-page{% if page.url == '/' %} home-page{% endif %}{% if page.url == '/schedule/' %} schedule-page{% endif %}{% if page.layout == 'session' %} session-page{% elsif page.layout == 'session-extension' %} session-page session-extension-page{% endif %}">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-container">

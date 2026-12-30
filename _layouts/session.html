@@ -3,24 +3,48 @@ layout: default
 ---
 
 {% assign title_parts = page.title | split: ' — ' %}
+{% assign session_title_parts = page.session_title | split: ' — ' %}
+{% if page.layout != 'session-extension' %}
 <nav class="lesson-back" aria-label="Course navigation">
   <a href="{{ '/schedule/' | relative_url }}">← Back to course schedule</a>
 </nav>
+{% endif %}
 
 <header class="lesson-hero">
-  {% if title_parts.size > 1 %}
+  {% if page.layout == 'session-extension' %}
+    {% if session_title_parts.size > 1 %}
+      <p class="lesson-kicker">{{ session_title_parts | first }} / Extensions</p>
+      <h1>Explore further</h1>
+      <p class="lesson-extension-session">{{ page.session_title }}</p>
+    {% else %}
+      <p class="lesson-kicker">Session Extensions</p>
+      <h1>Explore further</h1>
+      {% if page.session_title %}<p class="lesson-extension-session">{{ page.session_title }}</p>{% endif %}
+    {% endif %}
+  {% elsif title_parts.size > 1 %}
     <p class="lesson-kicker">{{ title_parts | first }}</p>
     <h1>{{ title_parts | last }}</h1>
   {% else %}
     <p class="lesson-kicker">Session</p>
     <h1>{{ page.title }}</h1>
   {% endif %}
-  {% if page.central_question %}
+  {% if page.layout != 'session-extension' and page.central_question %}
     <div class="lesson-question">
       <p>Central question</p>
       <p>{{ page.central_question }}</p>
     </div>
   {% endif %}
+  {% if page.layout == 'session-extension' %}
+    <nav class="lesson-back" aria-label="Session navigation">
+      <a href="{{ page.session_url | relative_url }}">← Return to the main session</a>
+    </nav>
+  {% endif %}
 </header>
 
 {% include session-content.html %}
+
+{% if page.layout == 'session-extension' %}
+<nav class="lesson-extension-return" aria-label="Return to session">
+  <a href="{{ page.session_url | relative_url }}">← Return to the main session</a>
+</nav>
+{% endif %}
